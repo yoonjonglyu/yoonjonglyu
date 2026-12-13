@@ -1,0 +1,139 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0284C7,100:38BDF8&height=155&section=header&text=RYU%20(ISA)&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Local-First%20AGI%20%C2%B7%20Zero-Dep%20Engines%20%C2%B7%20Privacy-First%20Apps&descAlignY=63&descSize=15&animation=fadeIn" width="100%" alt="Ryu (ISA)" />
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&height=30&lines=Brain+%C3%97+Aria+%E2%80%94+%EB%A1%9C%EC%BB%AC+%ED%8D%BC%EC%8A%A4%ED%8A%B8+%ED%8D%BC%EC%8A%A4%EB%84%90+AGI+%ED%95%98%EB%84%A4%EC%8A%A4;Google+Play+%C2%B7+PWA+%EC%8B%A4%EC%84%9C%EB%B9%84%EC%8A%A4+%EC%95%B1+4%EC%A2%85+1%EC%9D%B8+%EA%B0%9C%EB%B0%9C+%EC%9A%B4%EC%98%81;Zero-Dependency+%2F+Headless+npm+%ED%8C%A8%ED%82%A4%EC%A7%80+9%EC%A2%85+%EB%B0%B0%ED%8F%AC" alt="Typing SVG" />
+</p>
+
+<p>
+  <a href="README.md"><img src="https://img.shields.io/badge/English-Switch-1E293B?style=flat-square" alt="English" /></a>
+  <a href="README.ko.md"><img src="https://img.shields.io/badge/한국어-Active-0EA5E9?style=flat-square" alt="한국어" /></a>
+  <a href="README.ja.md"><img src="https://img.shields.io/badge/日本語-Switch-1E293B?style=flat-square" alt="日本語" /></a>
+  <a href="README.zh-TW.md"><img src="https://img.shields.io/badge/繁體中文-Switch-1E293B?style=flat-square" alt="繁體中文" /></a>
+</p>
+
+<p>
+  <a href="https://yoonjonglyu.github.io/"><img src="https://img.shields.io/badge/포트폴리오-yoonjonglyu.github.io-0F172A?style=flat-square&logo=vercel" alt="포트폴리오" /></a>
+  <a href="https://yoonjonglyu.github.io/resume"><img src="https://img.shields.io/badge/이력서-CV-10B981?style=flat-square" alt="이력서" /></a>
+  <a href="https://ryuislabs.com/"><img src="https://img.shields.io/badge/스튜디오-RyuisLabs-6366F1?style=flat-square" alt="RyuisLabs" /></a>
+  <a href="mailto:yunjonglyu1@gmail.com"><img src="https://img.shields.io/badge/이메일-Contact-EF4444?style=flat-square&logo=gmail&logoColor=white" alt="이메일" /></a>
+  <img src="https://komarev.com/ghpvc/?username=yoonjonglyu&color=0EA5E9&style=flat-square&label=VIEWS" alt="Profile Views" />
+</p>
+
+</div>
+
+> **[RyuisLabs(류이즈랩스)](https://ryuislabs.com/) 설립자 & 1인 시스템 아키텍트** — **로컬 퍼스트 AI 런타임**, **Zero-Dependency TypeScript 엔진**, **프라이버시 보존형 크로스플랫폼 앱**을 설계하고 출시합니다.
+
+**📜 뿌리 & 디지털 아카이브 — [전주류씨 디지털 아카이브 (`jjryuarchive`)](https://yoonjonglyu.github.io/jjryuarchive/)** · [GitHub](https://github.com/yoonjonglyu/jjryuarchive)  
+*"뿌리를 잊지 않되, 현대의 언어로 기록하다."* 1974년 안동댐 수몰로 단절된 **전주류씨 수곡파(全州柳氏 水谷派)**의 21대 71위 계보와 문중 역사, 유네스코 세계기록유산 유교책판 사료를 영구 보존하기 위해 직접 구축한 오픈 디지털 아카이브입니다.
+
+---
+
+## 🧠 대표 AI 프로젝트 · Brain × Aria
+
+**[Brain (`ryuis-brain v2.0.7`)](https://github.com/yoonjonglyu/brain)** — CLI · Mission Control 웹 콕핏 · 24/7 메신저(Telegram · Slack · Discord) · OpenAI 호환 게이트웨이를 통합한 로컬 퍼스트 퍼스널 AGI 하네스입니다. 선택적으로 단일 자율 인격 **Dolls (`Aria · 청룡`)**를 장착할 수 있습니다.
+
+[![npm](https://img.shields.io/npm/v/ryuis-brain?style=flat-square&color=0EA5E9&logo=npm)](https://www.npmjs.com/package/ryuis-brain)
+[![GitHub](https://img.shields.io/badge/GitHub-brain-181717?style=flat-square&logo=github)](https://github.com/yoonjonglyu/brain)
+[![Case Study](https://img.shields.io/badge/포트폴리오-아키텍처_상세-10B981?style=flat-square)](https://yoonjonglyu.github.io/work/brain)
+[![CI](https://img.shields.io/github/actions/workflow/status/yoonjonglyu/brain/ci.yml?style=flat-square&label=CI)](https://github.com/yoonjonglyu/brain/actions/workflows/ci.yml)
+
+<details>
+<summary><b>빠른 시작 & 핵심 아키텍처 보기 (XML v2.3.0 · Dolls · 멀티 벤더 메시 · RSI)</b></summary>
+
+- **Zero-Coupling Dolls (`Aria`)**: `<= 280` 토큰 `<doll_identity>` 컴파일러, fail-closed Heartbeat 샌드박스(~86% 절감), 유계 진화 및 `/doll rollback`.
+- **안정적 런타임**: XML Protocol v2.3.0, `/model sync` 동적 라우팅(Google GenAI · Anthropic · OpenAI · OpenRouter · Ollama), 안전 폐루프 RSI(1~4), 64개+ 헤르메틱 테스트 스위트.
+
+```bash
+npm install -g ryuis-brain && brain
+```
+
+</details>
+
+---
+
+## 📱 출시 프로덕트
+
+| 앱 | 핵심 소개 | 링크 |
+| :--- | :--- | :--- |
+| **🔐 SeedVault** `v1.0.4` | 온디바이스 제로 지식 · PQC 대응 암호화 금고 (`Argon2id`, TEE 생체 인증, `FLAG_SECURE`, QR 백업) | [Google Play](https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault) · [아키텍처](https://yoonjonglyu.github.io/work/seedvault) |
+| **🌌 ABILITY: Gravity** `v1.1+` | 순수 Dart Melos(`core`·`time`·`timestop`·`ui`) 기반 4종 집중 타이머 & 4단계 코어 진화 | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.timer) · [아키텍처](https://yoonjonglyu.github.io/work/ability-gravity) |
+| **☯️ ABILITY: DaoXin** `v2.2.0` | 24종 매일의 화두와 공명 호흡 조식을 결합한 선협 수양 습관 트래커 (`React 19` · `Capacitor 8`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.daoxin) · [웹 PWA](https://yoonjonglyu.github.io/daoxin/) · [GitHub](https://github.com/yoonjonglyu/daoxin) · [아키텍처](https://yoonjonglyu.github.io/work/daoxin) |
+| **🧱 MemoFlow** `v2.0.8` | `IndexedDB` & 서버 없는 Google Drive LWW 동기화 지원 테트리스 블록 플래너 (`PWA` · `Android` · `Electron`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.memo) · [웹 PWA](https://yoonjonglyu.github.io/memo/) · [GitHub](https://github.com/yoonjonglyu/memo) · [아키텍처](https://yoonjonglyu.github.io/work/memo) |
+
+---
+
+## 📦 오픈소스 패키지
+
+| 패키지 | 최신 버전 | 핵심 역할 | 링크 |
+| :--- | :---: | :--- | :--- |
+| **`asharyu-design-token`** | [![npm](https://img.shields.io/npm/v/asharyu-design-token?style=flat-square&color=F59E0B)](https://www.npmjs.com/package/asharyu-design-token) | 음양오행 철학 기반 디자인 토큰 & Web Components | [공식 문서](https://docs.ryuislabs.com/) · [Storybook](https://6ab8fb6e60439097bb30e754-yzlzxhzexx.chromatic.com/) · [아키텍처](https://yoonjonglyu.github.io/work/asharyu-design) |
+| **`ryuis-gamecore`** | [![npm](https://img.shields.io/npm/v/ryuis-gamecore?style=flat-square&color=10B981)](https://www.npmjs.com/package/ryuis-gamecore) | 0-Dependency 결정론적 ECS, PCG32, 전투 & 롤백 | [GitHub](https://github.com/yoonjonglyu/gamecore) · [문서](https://yoonjonglyu.github.io/archive/package/ryuis-gamecore) |
+| **`isa-auth`** | [![npm](https://img.shields.io/npm/v/isa-auth?style=flat-square&color=8B5CF6)](https://www.npmjs.com/package/isa-auth) | 통합 인증 스위트: OAuth2/PKCE, SIWE, World ID, Passkey & MCP | [GitHub](https://github.com/yoonjonglyu/isa-auth) · [데모](https://yoonjonglyu.github.io/isa-auth/) · [문서](https://yoonjonglyu.github.io/archive/package/isa-auth) |
+| **`isa-util`** | [![npm](https://img.shields.io/npm/v/isa-util?style=flat-square&color=3B82F6)](https://www.npmjs.com/package/isa-util) | 0-Dep TS 범용 유틸리티 (11개 서브패스, CSPRNG, 271 테스트) | [GitHub](https://github.com/yoonjonglyu/util-helper) · [아키텍처](https://yoonjonglyu.github.io/work/isa-util) |
+| **`custom-swipe`** | [![npm](https://img.shields.io/npm/v/custom-swipe?style=flat-square&color=EC4899)](https://www.npmjs.com/package/custom-swipe) | React · Vue · Svelte · Web Components용 SSR 안전 스와이프 엔진 | [GitHub](https://github.com/yoonjonglyu/custom-swipe) · [데모](https://yoonjonglyu.github.io/custom-swipe/) · [아키텍처](https://yoonjonglyu.github.io/work/custom-swipe) |
+
+<details>
+<summary><b>추가 npm 패키지 · 웹 플랫폼 · 비공개 R&D 랩 펼치기</b></summary>
+
+- **추가 패키지**: [`react-tomato-talk`](https://github.com/yoonjonglyu/react-tomato-talk) ([데모](https://yoonjonglyu.github.io/react-tomato-talk/) · [npm](https://www.npmjs.com/package/react-tomato-talk)) · [`react-daumpost-hook`](https://github.com/yoonjonglyu/react-daumpost-hook) ([npm](https://www.npmjs.com/package/react-daumpost-hook)) · [`isa-react-memo`](https://www.npmjs.com/package/isa-react-memo)
+- **웹 플랫폼**: [RyuisLabs](https://ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/ryuislabs)) · [ISA Archive](https://yoonjonglyu.github.io/) ([GitHub](https://github.com/yoonjonglyu/yoonjonglyu.github.io)) · [IsApp](https://github.com/yoonjonglyu/iapp)
+- **비공개 R&D**: **RYUis : STATUS** (온디바이스 Zero-RAW AI 비전 & W3C VC) · **Logos Path** (48대 동서양 원전 & 명리 리더, Cloudflare Workers/D1) · **태고 Taego** (선협 3D/ECS RPG) · **PersonaBook**
+
+</details>
+
+---
+
+## 🏛️ 생태계 맵 & 기술 스택
+
+> 다이어그램의 노드를 클릭하면 해당 저장소 · 라이브 앱 · 공식 문서로 바로 이동합니다.
+
+```mermaid
+flowchart LR
+    Core["코어 엔진 - Asharyu / GameCore / isa-auth / isa-util"]
+    Brain["Brain x Aria v2.0.7 - 퍼스널 AGI"]
+    Apps["출시 앱 - SeedVault / Gravity / DaoXin / MemoFlow"]
+    Hub["RyuisLabs · ISA Archive · 전주류씨 아카이브"]
+
+    Core --> Brain
+    Core --> Apps
+    Brain --> Hub
+    Apps --> Hub
+
+    click Core "https://docs.ryuislabs.com/" "Asharyu 디자인 문서 열기"
+    click Brain "https://github.com/yoonjonglyu/brain" "Brain x Aria GitHub 열기"
+    click Apps "https://yoonjonglyu.github.io/work/seedvault" "출시 프로덕트 보기"
+    click Hub "https://yoonjonglyu.github.io/" "ISA Archive 포트폴리오 방문"
+```
+
+<details>
+<summary><b>🛠 주요 기술 스택</b></summary>
+
+- **Frontend**: React 19, Next.js 16, TypeScript, Tailwind CSS 4, Web Components, Jotai, Storybook, Three.js
+- **Cross-Platform**: Flutter (Melos), Capacitor 8, Electron 23, Expo, Workbox PWA
+- **AI & Security**: Node.js 22+, SQLite WAL, IndexedDB, Google GenAI / OpenAI / Anthropic / Ollama, MCP, Argon2id, AES-256-GCM, Ed25519
+- **Infra & QA**: Cloudflare Workers (Hono · D1 · R2), Docker, GitHub Actions, Vitest, Jest
+
+</details>
+
+---
+
+## 📊 GitHub 활동 지표
+
+<div align="center">
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=yoonjonglyu&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D6" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoonjonglyu&langs_count=6&hide=html,css&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D6" height="170" alt="Top Languages" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com/?user=yoonjonglyu&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8" height="165" alt="GitHub Streak" />
+</p>
+
+**바로가기:** [포트폴리오](https://yoonjonglyu.github.io/) · [이력서](https://yoonjonglyu.github.io/resume) · [RyuisLabs](https://ryuislabs.com/) · [전주류씨 아카이브](https://yoonjonglyu.github.io/jjryuarchive/) · [Tistory](https://isa-dev.tistory.com) · [Medium](https://medium.com/@yunjongRyu) · [이메일](mailto:yunjonglyu1@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0284C7,100:0B1120&height=95&section=footer" width="100%" alt="Footer Wave" />
+
+</div>

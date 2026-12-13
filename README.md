@@ -1,103 +1,139 @@
 <div align="center">
 
-# 👋 Hi, I'm Ryu (ISA)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0284C7,100:38BDF8&height=155&section=header&text=RYU%20(ISA)&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Local-First%20AGI%20%C2%B7%20Zero-Dep%20Engines%20%C2%B7%20Privacy-First%20Apps&descAlignY=63&descSize=15&animation=fadeIn" width="100%" alt="Ryu (ISA)" />
 
-Frontend-focused developer specializing in **React**, **TypeScript**, and **component-driven architecture**.  
-I build **reusable UI/UX systems**, rapid prototypes, and modern **web/mobile applications**.
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&height=30&lines=Building+Brain+%C3%97+Aria+%E2%80%94+Local-First+Personal+AGI+Harness;Shipping+4+Live+Apps+on+Google+Play+%26+Web+PWA;Maintaining+9+Zero-Dep+%2F+Headless+npm+Packages" alt="Typing SVG" />
+</p>
 
----
+<p>
+  <a href="README.md"><img src="https://img.shields.io/badge/English-Active-0EA5E9?style=flat-square" alt="English" /></a>
+  <a href="README.ko.md"><img src="https://img.shields.io/badge/한국어-Switch-1E293B?style=flat-square" alt="한국어" /></a>
+  <a href="README.ja.md"><img src="https://img.shields.io/badge/日本語-Switch-1E293B?style=flat-square" alt="日本語" /></a>
+  <a href="README.zh-TW.md"><img src="https://img.shields.io/badge/繁體中文-Switch-1E293B?style=flat-square" alt="繁體中文" /></a>
+</p>
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=FFD62E)
-![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
-
-
+<p>
+  <a href="https://yoonjonglyu.github.io/"><img src="https://img.shields.io/badge/Portfolio-yoonjonglyu.github.io-0F172A?style=flat-square&logo=vercel" alt="Portfolio" /></a>
+  <a href="https://yoonjonglyu.github.io/resume"><img src="https://img.shields.io/badge/Resume-CV-10B981?style=flat-square" alt="Resume" /></a>
+  <a href="https://ryuislabs.com/"><img src="https://img.shields.io/badge/Studio-RyuisLabs-6366F1?style=flat-square" alt="RyuisLabs" /></a>
+  <a href="mailto:yunjonglyu1@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EF4444?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=yoonjonglyu&color=0EA5E9&style=flat-square&label=VIEWS" alt="Profile Views" />
+</p>
 
 </div>
 
----
+> Solo Systems Architect & Founder at **[RyuisLabs](https://ryuislabs.com/)** — crafting **local-first AI runtimes**, **zero-dependency TypeScript engines**, and **privacy-preserving cross-platform products**.
 
-## 🛠 Tech Stack
-
-### **Frontend**
-- React, TypeScript, JavaScript  
-- Component-driven UI architecture  
-- CSS Modules, SCSS, Tailwind, Emotion, Styled Components  
-- Storybook-based design system  
-- Jest / React Testing Library
-
-### **Backend / Infra**
-- Node.js (API, utility services)  
-- PHP7 (legacy service maintenance experience)  
-- AWS (Lambda, S3, CloudFront, EC2)  
-- Web3 (wallet integration & simple contract interaction)
-
-### **Tools / Workflow**
-- GitHub Actions (CI/CD automation)  
-- PWA development & offline-first architecture  
-- Hybrid App / WebView distribution  
-- State management with Jotai(Recoil) / Redux-Saga
+**📜 Roots & Digital Heritage — [Jeonju Ryu Clan Archive (`jjryuarchive`)](https://yoonjonglyu.github.io/jjryuarchive/)** · [GitHub](https://github.com/yoonjonglyu/jjryuarchive)  
+*"Never forget your roots, record them in today's language."* An open digital heritage project preserving the 21-generation / 71-ancestor genealogy of my clan (**Jeonju Ryu Sugok-pa / 全州柳氏 水谷派**), 1974 Andong Dam submersion records, and UNESCO Memory of the World archives on the permanent open web.
 
 ---
 
-## ⭐ Featured Projects
+## 🧠 Flagship AI · Brain × Aria
 
-### **Memo App (PWA)**
-A lightweight, production-grade PWA for short-term notes and schedule management.  
-Key work includes:
-- Recoil-based state synchronization optimization  
-- PWA service worker refinement  
-- UI component structure refactoring for better reuse  
-- Preparing installable packages for mobile platforms  
+**[Brain (`ryuis-brain v2.0.7`)](https://github.com/yoonjonglyu/brain)** — A local-first Personal AGI (J.A.R.V.I.S.) harness across CLI, Web Cockpit, 24/7 Messengers (Telegram · Slack · Discord), and an OpenAI-compatible Gateway, with an optional mounted autonomous identity **Dolls (`Aria · Azure Dragon`)**.
 
----
+[![npm](https://img.shields.io/npm/v/ryuis-brain?style=flat-square&color=0EA5E9&logo=npm)](https://www.npmjs.com/package/ryuis-brain)
+[![GitHub](https://img.shields.io/badge/GitHub-brain-181717?style=flat-square&logo=github)](https://github.com/yoonjonglyu/brain)
+[![Case Study](https://img.shields.io/badge/Portfolio-Deep_Dive-10B981?style=flat-square)](https://yoonjonglyu.github.io/work/brain)
+[![CI](https://img.shields.io/github/actions/workflow/status/yoonjonglyu/brain/ci.yml?style=flat-square&label=CI)](https://github.com/yoonjonglyu/brain/actions/workflows/ci.yml)
 
-### **Isa-util**
-A general-purpose utility library designed for real production workflows.  
-- Identifier-based async call merging / queue flushing  
-- API request deduplication and performance optimization  
-- Strong TypeScript typing for predictable behavior
+<details>
+<summary><b>Quick Start & Core Architecture (XML v2.3.0 · Dolls · Multi-Vendor Mesh · RSI)</b></summary>
 
----
+- **Zero-Coupling Dolls (`Aria`)**: `<= 280` tok `<doll_identity>` compiler, fail-closed Heartbeat sandbox (~86% token savings), bounded evolution & `/doll rollback`.
+- **Resilient Runtime**: XML Protocol v2.3.0, live `/model sync` routing across Google GenAI / Anthropic / OpenAI / OpenRouter / Ollama, safe closed-loop RSI (1–4), and 64+ hermetic test suites.
 
-### **Component / Asharyu Design System (private)**
-A modular design system built with **React + TypeScript + Storybook**.  
-- Hundreds of reusable UI/UX patterns  
-- Planning migration from Emotion to CSS Modules for scalability  
-- Supports rapid prototyping for web apps & hybrid apps  
-- Establishing naming conventions and atomic component rules
+```bash
+npm install -g ryuis-brain && brain
+```
+
+</details>
 
 ---
 
-## ⚡ GitHub Stats
+## 📱 Shipped Products
 
-![Ryu GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=yoonjonglyu&show_icons=true&theme=material-palenight&include_all_commits=true&count_private=true)
-
-### **Languages**
-(Hidden HTML/CSS)
-
-[![Top Langs](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=yoonjonglyu&langs_count=10&hide=html,css&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-
----
-
-## 🎯 Current Focus
-
-- Rebuilding and stabilizing the internal design system  
-- Improving PWA & Hybrid App production pipelines  
-
-- Prototyping tools for small and personal launch-ready apps  
+| App | What It Does | Links |
+| :--- | :--- | :--- |
+| **🔐 SeedVault** `v1.0.4` | On-device Zero-Knowledge & PQC-ready vault (`Argon2id`, TEE Biometrics, `FLAG_SECURE`, Air-Gapped QR) | [Google Play](https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault) · [Case Study](https://yoonjonglyu.github.io/work/seedvault) |
+| **🌌 ABILITY: Gravity** `v1.1+` | Focus timer & 4-tier core evolution built on Pure-Dart Melos (`core` · `time` · `timestop` · `ui`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.timer) · [Case Study](https://yoonjonglyu.github.io/work/ability-gravity) |
+| **☯️ ABILITY: DaoXin** `v2.2.0` | Xianxia cultivation habit tracker with 24 daily *Hwadu* & resonance breathing (`React 19` · `Capacitor 8`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.daoxin) · [Live PWA](https://yoonjonglyu.github.io/daoxin/) · [GitHub](https://github.com/yoonjonglyu/daoxin) · [Case Study](https://yoonjonglyu.github.io/work/daoxin) |
+| **🧱 MemoFlow** `v2.0.8` | Tetris-block offline planner with `IndexedDB` & serverless Google Drive LWW sync (`PWA` · `Android` · `Electron`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.memo) · [Live PWA](https://yoonjonglyu.github.io/memo/) · [GitHub](https://github.com/yoonjonglyu/memo) · [Case Study](https://yoonjonglyu.github.io/work/memo) |
 
 ---
 
-## 🔗 Links
+## 📦 Open-Source Packages
 
-- **GitHub Page**: https://yoonjonglyu.github.io  
-- **Email**: [![Gmail Badge](https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:yunjonglyu1@gmail.com)
-- **Medium**: https://medium.com/@yunjongRyu  
-- **Tistory**: https://isa-dev.tistory.com
+| Package | Version | Role | Links |
+| :--- | :---: | :--- | :--- |
+| **`asharyu-design-token`** | [![npm](https://img.shields.io/npm/v/asharyu-design-token?style=flat-square&color=F59E0B)](https://www.npmjs.com/package/asharyu-design-token) | Five-Elements design tokens & Web Components | [Docs](https://docs.ryuislabs.com/) · [Storybook](https://6ab8fb6e60439097bb30e754-yzlzxhzexx.chromatic.com/) · [Case Study](https://yoonjonglyu.github.io/work/asharyu-design) |
+| **`ryuis-gamecore`** | [![npm](https://img.shields.io/npm/v/ryuis-gamecore?style=flat-square&color=10B981)](https://www.npmjs.com/package/ryuis-gamecore) | Zero-dep deterministic ECS, PCG32, combat & rollback | [GitHub](https://github.com/yoonjonglyu/gamecore) · [Archive](https://yoonjonglyu.github.io/archive/package/ryuis-gamecore) |
+| **`isa-auth`** | [![npm](https://img.shields.io/npm/v/isa-auth?style=flat-square&color=8B5CF6)](https://www.npmjs.com/package/isa-auth) | Unified auth: OAuth2/PKCE, SIWE, World ID, Passkey & MCP | [GitHub](https://github.com/yoonjonglyu/isa-auth) · [Live Demo](https://yoonjonglyu.github.io/isa-auth/) · [Archive](https://yoonjonglyu.github.io/archive/package/isa-auth) |
+| **`isa-util`** | [![npm](https://img.shields.io/npm/v/isa-util?style=flat-square&color=3B82F6)](https://www.npmjs.com/package/isa-util) | Zero-dep TS utility suite (11 subpaths, CSPRNG, 271 tests) | [GitHub](https://github.com/yoonjonglyu/util-helper) · [Case Study](https://yoonjonglyu.github.io/work/isa-util) |
+| **`custom-swipe`** | [![npm](https://img.shields.io/npm/v/custom-swipe?style=flat-square&color=EC4899)](https://www.npmjs.com/package/custom-swipe) | SSR-safe headless swipe engine (React · Vue · Svelte · WC) | [GitHub](https://github.com/yoonjonglyu/custom-swipe) · [Live Demo](https://yoonjonglyu.github.io/custom-swipe/) · [Case Study](https://yoonjonglyu.github.io/work/custom-swipe) |
 
+<details>
+<summary><b>More npm packages, Web Platforms & Private R&D Labs</b></summary>
+
+- **More Packages**: [`react-tomato-talk`](https://github.com/yoonjonglyu/react-tomato-talk) ([Demo](https://yoonjonglyu.github.io/react-tomato-talk/) · [npm](https://www.npmjs.com/package/react-tomato-talk)) · [`react-daumpost-hook`](https://github.com/yoonjonglyu/react-daumpost-hook) ([npm](https://www.npmjs.com/package/react-daumpost-hook)) · [`isa-react-memo`](https://www.npmjs.com/package/isa-react-memo)
+- **Web Platforms**: [RyuisLabs](https://ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/ryuislabs)) · [ISA Archive](https://yoonjonglyu.github.io/) ([GitHub](https://github.com/yoonjonglyu/yoonjonglyu.github.io)) · [IsApp](https://github.com/yoonjonglyu/iapp)
+- **Private R&D**: **RYUis : STATUS** (On-Device Zero-RAW AI Vision & W3C VC) · **Logos Path** (48-Canon & *Myungri* Reader on Cloudflare Workers/D1) · **Taego** (Xianxia 3D/ECS RPG) · **PersonaBook**
+
+</details>
+
+---
+
+## 🏛️ Ecosystem Map & Stack
+
+> Click any node below to jump straight to its repository, live app, or docs.
+
+```mermaid
+flowchart LR
+    Core["Core Engines - Asharyu / GameCore / isa-auth / isa-util"]
+    Brain["Brain x Aria v2.0.7 - Personal AGI"]
+    Apps["Google Play & PWA - SeedVault / Gravity / DaoXin / MemoFlow"]
+    Hub["RyuisLabs · ISA Archive · jjryuarchive"]
+
+    Core --> Brain
+    Core --> Apps
+    Brain --> Hub
+    Apps --> Hub
+
+    click Core "https://docs.ryuislabs.com/" "Open Asharyu Design Docs"
+    click Brain "https://github.com/yoonjonglyu/brain" "Open Brain x Aria"
+    click Apps "https://yoonjonglyu.github.io/work/seedvault" "View Shipped Products"
+    click Hub "https://yoonjonglyu.github.io/" "Visit ISA Archive Portfolio"
+```
+
+<details>
+<summary><b>🛠 Core Tech Stack</b></summary>
+
+- **Frontend**: React 19, Next.js 16, TypeScript, Tailwind CSS 4, Web Components, Jotai, Storybook, Three.js
+- **Cross-Platform**: Flutter (Melos), Capacitor 8, Electron 23, Expo, Workbox PWA
+- **AI & Security**: Node.js 22+, SQLite WAL, IndexedDB, Google GenAI / OpenAI / Anthropic / Ollama, MCP, Argon2id, AES-256-GCM, Ed25519
+- **Infra & QA**: Cloudflare Workers (Hono · D1 · R2), Docker, GitHub Actions, Vitest, Jest
+
+</details>
+
+---
+
+## 📊 GitHub Metrics
+
+<div align="center">
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=yoonjonglyu&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D6" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoonjonglyu&langs_count=6&hide=html,css&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D6" height="170" alt="Top Languages" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com/?user=yoonjonglyu&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8" height="165" alt="GitHub Streak" />
+</p>
+
+**Links:** [Portfolio](https://yoonjonglyu.github.io/) · [Resume](https://yoonjonglyu.github.io/resume) · [RyuisLabs](https://ryuislabs.com/) · [Clan Archive](https://yoonjonglyu.github.io/jjryuarchive/) · [Tistory](https://isa-dev.tistory.com) · [Medium](https://medium.com/@yunjongRyu) · [Email](mailto:yunjonglyu1@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0284C7,100:0B1120&height=95&section=footer" width="100%" alt="Footer Wave" />
+
+</div>
