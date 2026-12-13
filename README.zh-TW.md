@@ -17,7 +17,7 @@
   <a href="https://yoonjonglyu.github.io/"><img src="https://img.shields.io/badge/作品集-yoonjonglyu.github.io-0F172A?style=flat-square&logo=vercel" alt="作品集" /></a>
   <a href="https://yoonjonglyu.github.io/resume"><img src="https://img.shields.io/badge/履歷-CV-10B981?style=flat-square" alt="履歷" /></a>
   <a href="https://ryuislabs.com/"><img src="https://img.shields.io/badge/工作室-RyuisLabs-6366F1?style=flat-square" alt="RyuisLabs" /></a>
-  <a href="mailto:yunjonglyu1@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EF4444?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:yunjonglyu@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EF4444?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=yoonjonglyu&color=0EA5E9&style=flat-square&label=VIEWS" alt="Profile Views" />
 </p>
 
@@ -132,7 +132,7 @@ flowchart LR
   <img src="https://streak-stats.demolab.com/?user=yoonjonglyu&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8" height="165" alt="GitHub Streak" />
 </p>
 
-**相關連結：** [作品集](https://yoonjonglyu.github.io/) · [履歷](https://yoonjonglyu.github.io/resume) · [RyuisLabs](https://ryuislabs.com/) · [全州柳氏典藏](https://yoonjonglyu.github.io/jjryuarchive/) · [Tistory](https://isa-dev.tistory.com) · [Medium](https://medium.com/@yunjongRyu) · [Email](mailto:yunjonglyu1@gmail.com)
+**相關連結：** [作品集](https://yoonjonglyu.github.io/) · [履歷](https://yoonjonglyu.github.io/resume) · [RyuisLabs](https://ryuislabs.com/) · [全州柳氏典藏](https://yoonjonglyu.github.io/jjryuarchive/) · [Tistory](https://isa-dev.tistory.com) · [Medium](https://medium.com/@yunjongRyu) · [Email](mailto:yunjonglyu@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0284C7,100:0B1120&height=95&section=footer" width="100%" alt="Footer Wave" />
 
