@@ -45,7 +45,7 @@
 - **Zero-Coupling Dolls (`Aria`)**: `<= 280` tok `<doll_identity>` compiler, fail-closed Heartbeat sandbox (~86% token savings), bounded evolution & `/doll rollback`.
 - **Resilient Runtime**: XML Protocol v2.3.0, live `/model sync` routing across Google GenAI / Anthropic / OpenAI / OpenRouter / Ollama, safe closed-loop RSI (1–4), and 64+ hermetic test suites.
 
-- The current development work consolidates the harness and plugins in one workspace, extends Dolls with durable bounded intentions and recovery, and adds adaptive BASIC execution with evidence-aware desktop actions. The public npm release is 2.0.9; these newer changes are under validation and are not represented as a published release.
+- GitHub Release v2.0.10 is available. It includes the harness/plugin workspace, durable bounded Doll intentions, adaptive BASIC execution, evidence-aware desktop actions, MCP integration, locale support, Live Studio, and nine packaged official plugins. CI and npm publication completed; the public npm registry still reports 2.0.9 as latest at the time of this update. See the release notes for current availability. [GitHub Release v2.0.10](https://github.com/yoonjonglyu/brain/releases/tag/v2.0.10)
 
 ```bash
 npm install -g ryuis-brain && brain
