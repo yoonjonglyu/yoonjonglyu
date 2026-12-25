@@ -32,7 +32,7 @@
 
 ## 🧠 フラッグシップAI · Brain × Aria
 
-**[Brain (`ryuis-brain v2.0.9`)](https://github.com/yoonjonglyu/brain)** — CLI・Mission Control Webコックピット・24/7メッセンジャー（Telegram · Slack · Discord）・OpenAI互換ゲートウェイを統合したローカルファーストのパーソナルAGIハーネス。任意の単一自律人格 **Dolls (`Aria · 青龍`)** を装着可能です。
+**[Brain (`ryuis-brain v2.0.10`)](https://github.com/yoonjonglyu/brain)** — CLI・Mission Control Webコックピット・24/7メッセンジャー（Telegram · Slack · Discord）・OpenAI互換ゲートウェイを統合したローカルファーストのパーソナルAGIハーネス。任意の単一自律人格 **Dolls (`Aria · 青龍`)** を装着可能です。
 
 [![npm](https://img.shields.io/npm/v/ryuis-brain?style=flat-square&color=0EA5E9&logo=npm)](https://www.npmjs.com/package/ryuis-brain)
 [![GitHub](https://img.shields.io/badge/GitHub-brain-181717?style=flat-square&logo=github)](https://github.com/yoonjonglyu/brain)
@@ -45,7 +45,7 @@
 - **Zero-Coupling Dolls (`Aria`)**: `<= 280` トークン `<doll_identity>` コンパイラ、fail-closed Heartbeat サンドボックス（約86%削減）、有界進化 & `/doll rollback`。
 - **高信頼ランタイム**: XML Protocol v2.3.0、`/model sync` 動的ルーティング（Google GenAI · Anthropic · OpenAI · OpenRouter · Ollama）、安全閉ループ RSI（1〜4）、64+ ハーメティックテストスイート。
 
-- GitHub Release v2.0.10 を公開しました。ハーネス・プラグインのワークスペース、Dolls の永続的な意図と制限付き自律実行、適応型 BASIC 実行、観測に基づくデスクトップ操作、MCP 連携、多言語対応、Live Studio、公式プラグイン9個を含みます。CI と npm の公開処理は成功しましたが、更新時点の公開 npm レジストリの最新表示は 2.0.9 です。提供状況はリリースノートを確認してください。 [GitHub Release v2.0.10](https://github.com/yoonjonglyu/brain/releases/tag/v2.0.10)
+- GitHub Release v2.0.10 を公開しました。ハーネス・プラグインのワークスペース、Dolls の永続的な意図と制限付き自律実行、適応型 BASIC 実行、観測に基づくデスクトップ操作、MCP 連携、多言語対応、Live Studio、公式プラグイン9個を含みます。CI と npm 公開が完了し、npm 最新バージョン 2.0.10 が公開されています。 [GitHub Release v2.0.10](https://github.com/yoonjonglyu/brain/releases/tag/v2.0.10) · [npm v2.0.10](https://www.npmjs.com/package/ryuis-brain/v/2.0.10)
 
 ```bash
 npm install -g ryuis-brain && brain
@@ -94,7 +94,7 @@ npm install -g ryuis-brain && brain
 ```mermaid
 flowchart LR
     Core["コアエンジン - Asharyu / GameCore / isa-auth / isa-util"]
-    Brain["Brain x Aria v2.0.9 - パーソナルAGI"]
+    Brain["Brain x Aria v2.0.10 - パーソナルAGI"]
     Apps["リリースアプリ - SeedVault / Gravity / DaoXin / MemoFlow"]
     Hub["RyuisLabs · ISA Archive · 全州柳氏アーカイブ"]
 

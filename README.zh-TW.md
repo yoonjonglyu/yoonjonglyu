@@ -32,7 +32,7 @@
 
 ## 🧠 旗艦 AI 專案 · Brain × Aria
 
-**[Brain (`ryuis-brain v2.0.9`)](https://github.com/yoonjonglyu/brain)** — 整合終端 CLI、Mission Control 網頁控制台、24/7 即時通訊（Telegram · Slack · Discord）與 OpenAI 相容閘道器的本地優先個人 AGI 框架，可選掛載單一自主人格 **Dolls (`Aria · 青龍`)**。
+**[Brain (`ryuis-brain v2.0.10`)](https://github.com/yoonjonglyu/brain)** — 整合終端 CLI、Mission Control 網頁控制台、24/7 即時通訊（Telegram · Slack · Discord）與 OpenAI 相容閘道器的本地優先個人 AGI 框架，可選掛載單一自主人格 **Dolls (`Aria · 青龍`)**。
 
 [![npm](https://img.shields.io/npm/v/ryuis-brain?style=flat-square&color=0EA5E9&logo=npm)](https://www.npmjs.com/package/ryuis-brain)
 [![GitHub](https://img.shields.io/badge/GitHub-brain-181717?style=flat-square&logo=github)](https://github.com/yoonjonglyu/brain)
@@ -45,7 +45,7 @@
 - **Zero-Coupling Dolls (`Aria`)**：`<= 280` tokens `<doll_identity>` 編譯器、fail-closed Heartbeat 沙盒（節省約 86% token）、有界演化與 `/doll rollback`。
 - **高可靠執行環境**：XML Protocol v2.3.0、`/model sync` 動態路由（Google GenAI · Anthropic · OpenAI · OpenRouter · Ollama）、安全閉環 RSI（1–4）與 64+ 密封整合測試。
 
-- GitHub Release v2.0.10 已發布，包含框架與外掛工作區、Dolls 持久意圖與受限自主執行、適應式 BASIC 執行、基於觀測證據的桌面操作、MCP 整合、多語言支援、Live Studio 及九個內建官方外掛。CI 與 npm 發布流程已成功，但更新時公開 npm 登錄庫仍顯示 2.0.9 為最新版本。實際提供狀態請參閱發布說明。 [GitHub Release v2.0.10](https://github.com/yoonjonglyu/brain/releases/tag/v2.0.10)
+- GitHub Release v2.0.10 已發布，包含框架與外掛工作區、Dolls 持久意圖與受限自主執行、適應式 BASIC 執行、基於觀測證據的桌面操作、MCP 整合、多語言支援、Live Studio 及九個內建官方外掛。CI 與 npm 發布均已完成，npm 最新版本 2.0.10 已公開。 [GitHub Release v2.0.10](https://github.com/yoonjonglyu/brain/releases/tag/v2.0.10) · [npm v2.0.10](https://www.npmjs.com/package/ryuis-brain/v/2.0.10)
 
 ```bash
 npm install -g ryuis-brain && brain
@@ -94,7 +94,7 @@ npm install -g ryuis-brain && brain
 ```mermaid
 flowchart LR
     Core["核心引擎 - Asharyu / GameCore / isa-auth / isa-util"]
-    Brain["Brain x Aria v2.0.9 - 個人 AGI"]
+    Brain["Brain x Aria v2.0.10 - 個人 AGI"]
     Apps["已發佈應用 - SeedVault / Gravity / DaoXin / MemoFlow"]
     Hub["RyuisLabs · ISA Archive · 全州柳氏典藏"]
 

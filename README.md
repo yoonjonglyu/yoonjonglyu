@@ -32,7 +32,7 @@
 
 ## 🧠 Flagship AI · Brain × Aria
 
-**[Brain (`ryuis-brain v2.0.9`)](https://github.com/yoonjonglyu/brain)** — A local-first Personal AGI (J.A.R.V.I.S.) harness across CLI, Web Cockpit, 24/7 Messengers (Telegram · Slack · Discord), and an OpenAI-compatible Gateway, with an optional mounted autonomous identity **Dolls (`Aria · Azure Dragon`)**.
+**[Brain (`ryuis-brain v2.0.10`)](https://github.com/yoonjonglyu/brain)** — A local-first Personal AGI (J.A.R.V.I.S.) harness across CLI, Web Cockpit, 24/7 Messengers (Telegram · Slack · Discord), and an OpenAI-compatible Gateway, with an optional mounted autonomous identity **Dolls (`Aria · Azure Dragon`)**.
 
 [![npm](https://img.shields.io/npm/v/ryuis-brain?style=flat-square&color=0EA5E9&logo=npm)](https://www.npmjs.com/package/ryuis-brain)
 [![GitHub](https://img.shields.io/badge/GitHub-brain-181717?style=flat-square&logo=github)](https://github.com/yoonjonglyu/brain)
@@ -45,7 +45,7 @@
 - **Zero-Coupling Dolls (`Aria`)**: `<= 280` tok `<doll_identity>` compiler, fail-closed Heartbeat sandbox (~86% token savings), bounded evolution & `/doll rollback`.
 - **Resilient Runtime**: XML Protocol v2.3.0, live `/model sync` routing across Google GenAI / Anthropic / OpenAI / OpenRouter / Ollama, safe closed-loop RSI (1–4), and 64+ hermetic test suites.
 
-- GitHub Release v2.0.10 is available. It includes the harness/plugin workspace, durable bounded Doll intentions, adaptive BASIC execution, evidence-aware desktop actions, MCP integration, locale support, Live Studio, and nine packaged official plugins. CI and npm publication completed; the public npm registry still reports 2.0.9 as latest at the time of this update. See the release notes for current availability. [GitHub Release v2.0.10](https://github.com/yoonjonglyu/brain/releases/tag/v2.0.10)
+- GitHub Release v2.0.10 is available. It includes the harness/plugin workspace, durable bounded Doll intentions, adaptive BASIC execution, evidence-aware desktop actions, MCP integration, locale support, Live Studio, and nine packaged official plugins. CI and npm publication completed; version 2.0.10 is publicly available on npm. [GitHub Release v2.0.10](https://github.com/yoonjonglyu/brain/releases/tag/v2.0.10) · [npm v2.0.10](https://www.npmjs.com/package/ryuis-brain/v/2.0.10)
 
 ```bash
 npm install -g ryuis-brain && brain
@@ -94,7 +94,7 @@ npm install -g ryuis-brain && brain
 ```mermaid
 flowchart LR
     Core["Core Engines - Asharyu / GameCore / isa-auth / isa-util"]
-    Brain["Brain x Aria v2.0.9 - Personal AGI"]
+    Brain["Brain x Aria v2.0.10 - Personal AGI"]
     Apps["Google Play & PWA - SeedVault / Gravity / DaoXin / MemoFlow"]
     Hub["RyuisLabs · ISA Archive · jjryuarchive"]
 

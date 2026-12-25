@@ -32,7 +32,7 @@
 
 ## 🧠 대표 AI 프로젝트 · Brain × Aria
 
-**[Brain (`ryuis-brain v2.0.9`)](https://github.com/yoonjonglyu/brain)** — CLI · Mission Control 웹 콕핏 · 24/7 메신저(Telegram · Slack · Discord) · OpenAI 호환 게이트웨이를 통합한 로컬 퍼스트 퍼스널 AGI 하네스입니다. 선택적으로 단일 자율 인격 **Dolls (`Aria · 청룡`)**를 장착할 수 있습니다.
+**[Brain (`ryuis-brain v2.0.10`)](https://github.com/yoonjonglyu/brain)** — CLI · Mission Control 웹 콕핏 · 24/7 메신저(Telegram · Slack · Discord) · OpenAI 호환 게이트웨이를 통합한 로컬 퍼스트 퍼스널 AGI 하네스입니다. 선택적으로 단일 자율 인격 **Dolls (`Aria · 청룡`)**를 장착할 수 있습니다.
 
 [![npm](https://img.shields.io/npm/v/ryuis-brain?style=flat-square&color=0EA5E9&logo=npm)](https://www.npmjs.com/package/ryuis-brain)
 [![GitHub](https://img.shields.io/badge/GitHub-brain-181717?style=flat-square&logo=github)](https://github.com/yoonjonglyu/brain)
@@ -45,7 +45,7 @@
 - **Zero-Coupling Dolls (`Aria`)**: `<= 280` 토큰 `<doll_identity>` 컴파일러, fail-closed Heartbeat 샌드박스(~86% 절감), 유계 진화 및 `/doll rollback`.
 - **안정적 런타임**: XML Protocol v2.3.0, `/model sync` 동적 라우팅(Google GenAI · Anthropic · OpenAI · OpenRouter · Ollama), 안전 폐루프 RSI(1~4), 64개+ 헤르메틱 테스트 스위트.
 
-- GitHub Release v2.0.10이 공개되었습니다. 하네스·플러그인 워크스페이스, Dolls의 지속 의도 및 제한된 자율 실행, 적응형 BASIC 실행, 관측 근거 기반 데스크톱 조작, MCP 연동, 다국어 지원, Live Studio와 공식 플러그인 9개를 포함합니다. CI와 npm 발행 작업은 성공했으며, 업데이트 시점의 공개 npm 레지스트리 최신 버전은 아직 2.0.9입니다. 최신 제공 상태는 릴리스 안내를 확인하세요. [GitHub Release v2.0.10](https://github.com/yoonjonglyu/brain/releases/tag/v2.0.10)
+- GitHub Release v2.0.10이 공개되었습니다. 하네스·플러그인 워크스페이스, Dolls의 지속 의도 및 제한된 자율 실행, 적응형 BASIC 실행, 관측 근거 기반 데스크톱 조작, MCP 연동, 다국어 지원, Live Studio와 공식 플러그인 9개를 포함합니다. CI 및 npm 발행이 완료되었으며 공개 npm 최신 버전 2.0.10을 확인했습니다. [GitHub Release v2.0.10](https://github.com/yoonjonglyu/brain/releases/tag/v2.0.10) · [npm v2.0.10](https://www.npmjs.com/package/ryuis-brain/v/2.0.10)
 
 ```bash
 npm install -g ryuis-brain && brain
@@ -94,7 +94,7 @@ npm install -g ryuis-brain && brain
 ```mermaid
 flowchart LR
     Core["코어 엔진 - Asharyu / GameCore / isa-auth / isa-util"]
-    Brain["Brain x Aria v2.0.9 - 퍼스널 AGI"]
+    Brain["Brain x Aria v2.0.10 - 퍼스널 AGI"]
     Apps["출시 앱 - SeedVault / Gravity / DaoXin / MemoFlow"]
     Hub["RyuisLabs · ISA Archive · 전주류씨 아카이브"]
 
