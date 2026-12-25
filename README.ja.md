@@ -14,8 +14,8 @@
 </p>
 
 <p>
-  <a href="https://yoonjonglyu.github.io/"><img src="https://img.shields.io/badge/ポートフォリオ-yoonjonglyu.github.io-0F172A?style=flat-square&logo=vercel" alt="ポートフォリオ" /></a>
-  <a href="https://yoonjonglyu.github.io/resume"><img src="https://img.shields.io/badge/履歴書-CV-10B981?style=flat-square" alt="履歴書" /></a>
+  <a href="https://archive.ryuislabs.com/"><img src="https://img.shields.io/badge/ポートフォリオ-yoonjonglyu.github.io-0F172A?style=flat-square&logo=vercel" alt="ポートフォリオ" /></a>
+  <a href="https://archive.ryuislabs.com/resume"><img src="https://img.shields.io/badge/履歴書-CV-10B981?style=flat-square" alt="履歴書" /></a>
   <a href="https://ryuislabs.com/"><img src="https://img.shields.io/badge/スタジオ-RyuisLabs-6366F1?style=flat-square" alt="RyuisLabs" /></a>
   <a href="mailto:yunjonglyu@gmail.com"><img src="https://img.shields.io/badge/メール-Contact-EF4444?style=flat-square&logo=gmail&logoColor=white" alt="メール" /></a>
   <img src="https://komarev.com/ghpvc/?username=yoonjonglyu&color=0EA5E9&style=flat-square&label=VIEWS" alt="Profile Views" />
@@ -32,11 +32,11 @@
 
 ## 🧠 フラッグシップAI · Brain × Aria
 
-**[Brain (`ryuis-brain v2.0.7`)](https://github.com/yoonjonglyu/brain)** — CLI・Mission Control Webコックピット・24/7メッセンジャー（Telegram · Slack · Discord）・OpenAI互換ゲートウェイを統合したローカルファーストのパーソナルAGIハーネス。任意の単一自律人格 **Dolls (`Aria · 青龍`)** を装着可能です。
+**[Brain (`ryuis-brain v2.0.9`)](https://github.com/yoonjonglyu/brain)** — CLI・Mission Control Webコックピット・24/7メッセンジャー（Telegram · Slack · Discord）・OpenAI互換ゲートウェイを統合したローカルファーストのパーソナルAGIハーネス。任意の単一自律人格 **Dolls (`Aria · 青龍`)** を装着可能です。
 
 [![npm](https://img.shields.io/npm/v/ryuis-brain?style=flat-square&color=0EA5E9&logo=npm)](https://www.npmjs.com/package/ryuis-brain)
 [![GitHub](https://img.shields.io/badge/GitHub-brain-181717?style=flat-square&logo=github)](https://github.com/yoonjonglyu/brain)
-[![Case Study](https://img.shields.io/badge/ポートフォリオ-アーキテクチャ詳細-10B981?style=flat-square)](https://yoonjonglyu.github.io/work/brain)
+[![Case Study](https://img.shields.io/badge/ポートフォリオ-アーキテクチャ詳細-10B981?style=flat-square)](https://archive.ryuislabs.com/work/brain)
 [![CI](https://img.shields.io/github/actions/workflow/status/yoonjonglyu/brain/ci.yml?style=flat-square&label=CI)](https://github.com/yoonjonglyu/brain/actions/workflows/ci.yml)
 
 <details>
@@ -44,6 +44,8 @@
 
 - **Zero-Coupling Dolls (`Aria`)**: `<= 280` トークン `<doll_identity>` コンパイラ、fail-closed Heartbeat サンドボックス（約86%削減）、有界進化 & `/doll rollback`。
 - **高信頼ランタイム**: XML Protocol v2.3.0、`/model sync` 動的ルーティング（Google GenAI · Anthropic · OpenAI · OpenRouter · Ollama）、安全閉ループ RSI（1〜4）、64+ ハーメティックテストスイート。
+
+- 現在の開発ではハーネスとプラグインを単一ワークスペースに集約し、Dolls の永続的な意図・復旧と制限付き自律実行、適応型 BASIC 実行、観測結果に基づくデスクトップ操作を強化しています。公開 npm リリースは 2.0.9 で、最新変更は検証中です。
 
 ```bash
 npm install -g ryuis-brain && brain
@@ -57,10 +59,10 @@ npm install -g ryuis-brain && brain
 
 | アプリ | 概要 | リンク |
 | :--- | :--- | :--- |
-| **🔐 SeedVault** `v1.0.4` | オンデバイス・ゼロ知識 & PQC対応暗号金庫 (`Argon2id`, TEE生体認証, `FLAG_SECURE`, QRバックアップ) | [Google Play](https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault) · [詳細](https://yoonjonglyu.github.io/work/seedvault) |
-| **🌌 ABILITY: Gravity** `v1.1+` | Pure-Dart Melos (`core`·`time`·`timestop`·`ui`) ベースの4種集中タイマー & 4段階コア進化 | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.timer) · [詳細](https://yoonjonglyu.github.io/work/ability-gravity) |
-| **☯️ ABILITY: DaoXin** `v2.2.0` | 毎日24種の公案と共鳴呼吸リチュアルを融合した仙侠修養習慣トラッカー (`React 19` · `Capacitor 8`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.daoxin) · [Web PWA](https://yoonjonglyu.github.io/daoxin/) · [GitHub](https://github.com/yoonjonglyu/daoxin) · [詳細](https://yoonjonglyu.github.io/work/daoxin) |
-| **🧱 MemoFlow** `v2.0.8` | `IndexedDB` & サーバーレス Google Drive LWW 同期対応テトリスブロック型プランナー (`PWA` · `Android` · `Electron`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.memo) · [Web PWA](https://yoonjonglyu.github.io/memo/) · [GitHub](https://github.com/yoonjonglyu/memo) · [詳細](https://yoonjonglyu.github.io/work/memo) |
+| **🔐 SeedVault** `v1.0.4` | オンデバイス・ゼロ知識 & PQC対応暗号金庫 (`Argon2id`, TEE生体認証, `FLAG_SECURE`, QRバックアップ) | [Google Play](https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault) · [詳細](https://archive.ryuislabs.com/work/seedvault) |
+| **🌌 ABILITY: Gravity** `v1.1+` | Pure-Dart Melos (`core`·`time`·`timestop`·`ui`) ベースの4種集中タイマー & 4段階コア進化 | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.timer) · [詳細](https://archive.ryuislabs.com/work/ability-gravity) |
+| **☯️ ABILITY: DaoXin** `v2.2.0` | 毎日24種の公案と共鳴呼吸リチュアルを融合した仙侠修養習慣トラッカー (`React 19` · `Capacitor 8`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.daoxin) · [Web PWA](https://yoonjonglyu.github.io/daoxin/) · [GitHub](https://github.com/yoonjonglyu/daoxin) · [詳細](https://archive.ryuislabs.com/work/daoxin) |
+| **🧱 MemoFlow** `v2.0.8` | `IndexedDB` & サーバーレス Google Drive LWW 同期対応テトリスブロック型プランナー (`PWA` · `Android` · `Electron`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.memo) · [Web PWA](https://yoonjonglyu.github.io/memo/) · [GitHub](https://github.com/yoonjonglyu/memo) · [詳細](https://archive.ryuislabs.com/work/memo) |
 
 ---
 
@@ -68,18 +70,18 @@ npm install -g ryuis-brain && brain
 
 | パッケージ | 最新版 | 役割 | リンク |
 | :--- | :---: | :--- | :--- |
-| **`asharyu-design-token`** | [![npm](https://img.shields.io/npm/v/asharyu-design-token?style=flat-square&color=F59E0B)](https://www.npmjs.com/package/asharyu-design-token) | 陰陽五行思想ベースのデザイン・トークン & Web Components | [公式ドキュメント](https://docs.ryuislabs.com/) · [Storybook](https://6ab8fb6e60439097bb30e754-yzlzxhzexx.chromatic.com/) · [詳細](https://yoonjonglyu.github.io/work/asharyu-design) |
-| **`ryuis-gamecore`** | [![npm](https://img.shields.io/npm/v/ryuis-gamecore?style=flat-square&color=10B981)](https://www.npmjs.com/package/ryuis-gamecore) | 0-Dependency 決定論的ECS、PCG32、戦闘・ロールバックエンジン | [GitHub](https://github.com/yoonjonglyu/gamecore) · [詳細](https://yoonjonglyu.github.io/archive/package/ryuis-gamecore) |
-| **`isa-auth`** | [![npm](https://img.shields.io/npm/v/isa-auth?style=flat-square&color=8B5CF6)](https://www.npmjs.com/package/isa-auth) | 統合認証スイート: OAuth2/PKCE, SIWE, World ID, Passkey & MCP | [GitHub](https://github.com/yoonjonglyu/isa-auth) · [ライブデモ](https://yoonjonglyu.github.io/isa-auth/) · [詳細](https://yoonjonglyu.github.io/archive/package/isa-auth) |
-| **`isa-util`** | [![npm](https://img.shields.io/npm/v/isa-util?style=flat-square&color=3B82F6)](https://www.npmjs.com/package/isa-util) | 0-Dep TS 汎用ユーティリティ (11サブパス、CSPRNG、271テスト) | [GitHub](https://github.com/yoonjonglyu/util-helper) · [詳細](https://yoonjonglyu.github.io/work/isa-util) |
-| **`custom-swipe`** | [![npm](https://img.shields.io/npm/v/custom-swipe?style=flat-square&color=EC4899)](https://www.npmjs.com/package/custom-swipe) | React · Vue · Svelte · Web Components向け SSR対応スワイプエンジン | [GitHub](https://github.com/yoonjonglyu/custom-swipe) · [ライブデモ](https://yoonjonglyu.github.io/custom-swipe/) · [詳細](https://yoonjonglyu.github.io/work/custom-swipe) |
+| **`asharyu-design-token`** | [![npm](https://img.shields.io/npm/v/asharyu-design-token?style=flat-square&color=F59E0B)](https://www.npmjs.com/package/asharyu-design-token) | 陰陽五行思想ベースのデザイン・トークン & Web Components | [公式ドキュメント](https://docs.ryuislabs.com/) · [Storybook](https://6ab8fb6e60439097bb30e754-yzlzxhzexx.chromatic.com/) · [詳細](https://archive.ryuislabs.com/work/asharyu-design) |
+| **`ryuis-gamecore`** | [![npm](https://img.shields.io/npm/v/ryuis-gamecore?style=flat-square&color=10B981)](https://www.npmjs.com/package/ryuis-gamecore) | 0-Dependency 決定論的ECS、PCG32、戦闘・ロールバックエンジン | [GitHub](https://github.com/yoonjonglyu/gamecore) · [詳細](https://archive.ryuislabs.com/archive/package/ryuis-gamecore) |
+| **`isa-auth`** | [![npm](https://img.shields.io/npm/v/isa-auth?style=flat-square&color=8B5CF6)](https://www.npmjs.com/package/isa-auth) | 統合認証スイート: OAuth2/PKCE, SIWE, World ID, Passkey & MCP | [GitHub](https://github.com/yoonjonglyu/isa-auth) · [ライブデモ](https://yoonjonglyu.github.io/isa-auth/) · [詳細](https://archive.ryuislabs.com/archive/package/isa-auth) |
+| **`isa-util`** | [![npm](https://img.shields.io/npm/v/isa-util?style=flat-square&color=3B82F6)](https://www.npmjs.com/package/isa-util) | 0-Dep TS 汎用ユーティリティ (11サブパス、CSPRNG、271テスト) | [GitHub](https://github.com/yoonjonglyu/util-helper) · [詳細](https://archive.ryuislabs.com/work/isa-util) |
+| **`custom-swipe`** | [![npm](https://img.shields.io/npm/v/custom-swipe?style=flat-square&color=EC4899)](https://www.npmjs.com/package/custom-swipe) | React · Vue · Svelte · Web Components向け SSR対応スワイプエンジン | [GitHub](https://github.com/yoonjonglyu/custom-swipe) · [ライブデモ](https://yoonjonglyu.github.io/custom-swipe/) · [詳細](https://archive.ryuislabs.com/work/custom-swipe) |
 
 <details>
 <summary><b>その他の npm パッケージ · Webプラットフォーム · 非公開 R&D ラボ</b></summary>
 
 - **追加パッケージ**: [`react-tomato-talk`](https://github.com/yoonjonglyu/react-tomato-talk) ([デモ](https://yoonjonglyu.github.io/react-tomato-talk/) · [npm](https://www.npmjs.com/package/react-tomato-talk)) · [`react-daumpost-hook`](https://github.com/yoonjonglyu/react-daumpost-hook) ([npm](https://www.npmjs.com/package/react-daumpost-hook)) · [`isa-react-memo`](https://www.npmjs.com/package/isa-react-memo)
-- **Webプラットフォーム**: [RyuisLabs](https://ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/ryuislabs)) · [ISA Archive](https://yoonjonglyu.github.io/) ([GitHub](https://github.com/yoonjonglyu/yoonjonglyu.github.io)) · [IsApp](https://github.com/yoonjonglyu/iapp)
-- **非公開 R&D**: **RYUis : STATUS** (オンデバイス Zero-RAW AIビジョン & W3C VC) · **Logos Path** (48大東西古典 & 命理リーダー, Cloudflare Workers/D1) · **太古 Taego** (仙侠 3D/ECS RPG) · **PersonaBook**
+- **Webプラットフォーム**: [RyuisLabs](https://ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/ryuislabs)) · [ISA Archive](https://archive.ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/yoonjonglyu.github.io)) · [IsApp](https://github.com/yoonjonglyu/iapp)
+- **R&D**: **RYUis : STATUS** — 個人の成長と訓練を記録するステータス画面。サービス基盤を整備した開発段階で、正式公開前です。 · **ABILITY: LogosPath** — 経典の読書と修行のための ABILITY シリーズアプリ — 公開予定。 · **Taego** · **PersonaBook**
 
 </details>
 
@@ -92,7 +94,7 @@ npm install -g ryuis-brain && brain
 ```mermaid
 flowchart LR
     Core["コアエンジン - Asharyu / GameCore / isa-auth / isa-util"]
-    Brain["Brain x Aria v2.0.7 - パーソナルAGI"]
+    Brain["Brain x Aria v2.0.9 - パーソナルAGI"]
     Apps["リリースアプリ - SeedVault / Gravity / DaoXin / MemoFlow"]
     Hub["RyuisLabs · ISA Archive · 全州柳氏アーカイブ"]
 
@@ -103,8 +105,8 @@ flowchart LR
 
     click Core "https://docs.ryuislabs.com/" "Asharyu デザインドキュメント"
     click Brain "https://github.com/yoonjonglyu/brain" "Brain x Aria GitHub"
-    click Apps "https://yoonjonglyu.github.io/work/seedvault" "リリース製品を見る"
-    click Hub "https://yoonjonglyu.github.io/" "ISA Archive ポートフォリオ"
+    click Apps "https://archive.ryuislabs.com/work/seedvault" "リリース製品を見る"
+    click Hub "https://archive.ryuislabs.com/" "ISA Archive ポートフォリオ"
 ```
 
 <details>
@@ -132,7 +134,7 @@ flowchart LR
   <img src="https://streak-stats.demolab.com/?user=yoonjonglyu&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8" height="165" alt="GitHub Streak" />
 </p>
 
-**リンク:** [ポートフォリオ](https://yoonjonglyu.github.io/) · [履歴書](https://yoonjonglyu.github.io/resume) · [RyuisLabs](https://ryuislabs.com/) · [全州柳氏アーカイブ](https://yoonjonglyu.github.io/jjryuarchive/) · [Tistory](https://isa-dev.tistory.com) · [Medium](https://medium.com/@yunjongRyu) · [メール](mailto:yunjonglyu@gmail.com)
+**リンク:** [ポートフォリオ](https://archive.ryuislabs.com/) · [履歴書](https://archive.ryuislabs.com/resume) · [RyuisLabs](https://ryuislabs.com/) · [全州柳氏アーカイブ](https://yoonjonglyu.github.io/jjryuarchive/) · [Tistory](https://isa-dev.tistory.com) · [Medium](https://medium.com/@yunjongRyu) · [メール](mailto:yunjonglyu@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0284C7,100:0B1120&height=95&section=footer" width="100%" alt="Footer Wave" />
 
