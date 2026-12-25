@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0284C7,100:38BDF8&height=155&section=header&text=RYU%20(ISA)&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Local-First%20AGI%20%C2%B7%20Zero-Dep%20Engines%20%C2%B7%20Privacy-First%20Apps&descAlignY=63&descSize=15&animation=fadeIn" width="100%" alt="Ryu (ISA)" />
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&height=30&lines=Building+Brain+%C3%97+Aria+%E2%80%94+Local-First+Personal+AGI+Harness;Shipping+4+Live+Apps+on+Google+Play+%26+Web+PWA;Maintaining+9+Zero-Dep+%2F+Headless+npm+Packages" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&height=30&lines=Building%20Brain%20%C3%97%20Aria%20%E2%80%94%20Local-First%20AI%20Agent%20Harness;Shipping%204%20Live%20Apps%20on%20Google%20Play%20%26%20Web%20PWA;Asharyu%20Design%20System%20%C2%B7%20Reusable%20TypeScript%20Libraries" alt="Typing SVG" />
 </p>
 
 <p>
@@ -55,6 +55,18 @@ npm install -g ryuis-brain && brain
 
 ---
 
+## 🎨 Flagship Design System · Asharyu
+
+**[Asharyu Design System](https://github.com/yoonjonglyu/asharyu-design-public)** — A Korean ink-wash-inspired design system based on Yin-Yang and Wu Xing, connecting semantic design tokens, Web Components, React 18/19, Figma exports and AI agent skills.
+
+[![asharyu-design-token](https://img.shields.io/npm/v/asharyu-design-token?style=flat-square&logo=npm&label=asharyu-design-token&color=F59E0B)](https://www.npmjs.com/package/asharyu-design-token)
+[![asharyu-design-web](https://img.shields.io/npm/v/asharyu-design-web?style=flat-square&logo=npm&label=asharyu-design-web&color=0EA5E9)](https://www.npmjs.com/package/asharyu-design-web)
+[![asharyu-design-react](https://img.shields.io/npm/v/asharyu-design-react?style=flat-square&logo=npm&label=asharyu-design-react&color=10B981)](https://www.npmjs.com/package/asharyu-design-react)
+
+[**Public Source**](https://github.com/yoonjonglyu/asharyu-design-public) · [Documentation](https://docs.ryuislabs.com/) · [Storybook](https://docs.ryuislabs.com/storybook/) · [Project introduction (Medium)](https://medium.com/@yunjongRyu/asharyu-bringing-korean-ink-wash-aesthetics-to-modern-web-interfaces-0127763139aa?postPublishedType=initial) · [Tistory](https://isa-dev.tistory.com/entry/Asharyu-Design-System-%EA%B3%B5%EA%B0%9C-%ED%86%A0%ED%81%B0%EC%97%90%EC%84%9C-%EC%8B%A4%EC%A0%9C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EA%B9%8C%EC%A7%80)
+
+---
+
 ## 📱 Shipped Products
 
 | App | What It Does | Links |
@@ -70,7 +82,6 @@ npm install -g ryuis-brain && brain
 
 | Package | Version | Role | Links |
 | :--- | :---: | :--- | :--- |
-| **`asharyu-design-token`** | [![npm](https://img.shields.io/npm/v/asharyu-design-token?style=flat-square&color=F59E0B)](https://www.npmjs.com/package/asharyu-design-token) | Five-Elements design tokens & Web Components | [Docs](https://docs.ryuislabs.com/) · [Storybook](https://6ab8fb6e60439097bb30e754-yzlzxhzexx.chromatic.com/) · [Case Study](https://archive.ryuislabs.com/work/asharyu-design) |
 | **`ryuis-gamecore`** | [![npm](https://img.shields.io/npm/v/ryuis-gamecore?style=flat-square&color=10B981)](https://www.npmjs.com/package/ryuis-gamecore) | Zero-dep deterministic ECS, PCG32, combat & rollback | [GitHub](https://github.com/yoonjonglyu/gamecore) · [Archive](https://archive.ryuislabs.com/archive/package/ryuis-gamecore) |
 | **`isa-auth`** | [![npm](https://img.shields.io/npm/v/isa-auth?style=flat-square&color=8B5CF6)](https://www.npmjs.com/package/isa-auth) | Unified auth: OAuth2/PKCE, SIWE, World ID, Passkey & MCP | [GitHub](https://github.com/yoonjonglyu/isa-auth) · [Live Demo](https://yoonjonglyu.github.io/isa-auth/) · [Archive](https://archive.ryuislabs.com/archive/package/isa-auth) |
 | **`isa-util`** | [![npm](https://img.shields.io/npm/v/isa-util?style=flat-square&color=3B82F6)](https://www.npmjs.com/package/isa-util) | Zero-dep TS utility suite (11 subpaths, CSPRNG, 271 tests) | [GitHub](https://github.com/yoonjonglyu/util-helper) · [Case Study](https://archive.ryuislabs.com/work/isa-util) |

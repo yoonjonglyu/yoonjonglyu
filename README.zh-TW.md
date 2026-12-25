@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0284C7,100:38BDF8&height=155&section=header&text=RYU%20(ISA)&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Local-First%20AGI%20%C2%B7%20Zero-Dep%20Engines%20%C2%B7%20Privacy-First%20Apps&descAlignY=63&descSize=15&animation=fadeIn" width="100%" alt="Ryu (ISA)" />
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&height=30&lines=Brain+%C3%97+Aria+%E2%80%94+%E6%9C%AC%E5%9C%B0%E5%84%AA%E5%85%88%E5%80%8B%E4%BA%BA+AGI+%E6%A1%86%E6%9E%B6;Google+Play+%C2%B7+PWA+4+%E6%AC%BE%E7%B7%9A%E4%B8%8A%E6%87%89%E7%94%A8%E7%8D%A8%E7%AB%8B%E9%96%8B%E7%99%BC%E7%87%9F%E9%81%8B;Zero-Dependency+%2F+Headless+npm+%E5%A5%97%E4%BB%B6+9+%E6%AC%BE%E9%96%8B%E6%BA%90%E7%99%BC%E4%BD%88" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&height=30&lines=Brain%20%C3%97%20Aria%20%E2%80%94%20%E6%9C%AC%E5%9C%B0%E5%84%AA%E5%85%88%20AI%20%E4%BB%A3%E7%90%86%E6%A1%86%E6%9E%B6;Google%20Play%20%C2%B7%20PWA%204%20%E6%AC%BE%E7%B7%9A%E4%B8%8A%E6%87%89%E7%94%A8%E9%96%8B%E7%99%BC%E7%87%9F%E9%81%8B;Asharyu%20%E8%A8%AD%E8%A8%88%E7%B3%BB%E7%B5%B1%20%C2%B7%20TypeScript%20%E5%87%BD%E5%BC%8F%E5%BA%AB" alt="Typing SVG" />
 </p>
 
 <p>
@@ -14,7 +14,7 @@
 </p>
 
 <p>
-  <a href="https://archive.ryuislabs.com/"><img src="https://img.shields.io/badge/作品集-yoonjonglyu.github.io-0F172A?style=flat-square&logo=vercel" alt="作品集" /></a>
+  <a href="https://archive.ryuislabs.com/"><img src="https://img.shields.io/badge/作品集-ISA_Archive-0F172A?style=flat-square&logo=vercel" alt="作品集" /></a>
   <a href="https://archive.ryuislabs.com/resume"><img src="https://img.shields.io/badge/履歷-CV-10B981?style=flat-square" alt="履歷" /></a>
   <a href="https://ryuislabs.com/"><img src="https://img.shields.io/badge/工作室-RyuisLabs-6366F1?style=flat-square" alt="RyuisLabs" /></a>
   <a href="mailto:yunjonglyu@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EF4444?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -55,6 +55,18 @@ npm install -g ryuis-brain && brain
 
 ---
 
+## 🎨 旗艦設計系統 · Asharyu
+
+**[Asharyu Design System](https://github.com/yoonjonglyu/asharyu-design-public)** — 以韓國水墨畫和陰陽五行為靈感的設計系統，提供語意設計權杖、Web Components、React 18/19 元件、Figma 匯出及 AI 代理技能。
+
+[![asharyu-design-token](https://img.shields.io/npm/v/asharyu-design-token?style=flat-square&logo=npm&label=asharyu-design-token&color=F59E0B)](https://www.npmjs.com/package/asharyu-design-token)
+[![asharyu-design-web](https://img.shields.io/npm/v/asharyu-design-web?style=flat-square&logo=npm&label=asharyu-design-web&color=0EA5E9)](https://www.npmjs.com/package/asharyu-design-web)
+[![asharyu-design-react](https://img.shields.io/npm/v/asharyu-design-react?style=flat-square&logo=npm&label=asharyu-design-react&color=10B981)](https://www.npmjs.com/package/asharyu-design-react)
+
+[**公開原始碼**](https://github.com/yoonjonglyu/asharyu-design-public) · [官方文件](https://docs.ryuislabs.com/) · [Storybook](https://docs.ryuislabs.com/storybook/) · [專案介紹文章 (Medium)](https://medium.com/@yunjongRyu/asharyu-bringing-korean-ink-wash-aesthetics-to-modern-web-interfaces-0127763139aa?postPublishedType=initial) · [Tistory](https://isa-dev.tistory.com/entry/Asharyu-Design-System-%EA%B3%B5%EA%B0%9C-%ED%86%A0%ED%81%B0%EC%97%90%EC%84%9C-%EC%8B%A4%EC%A0%9C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EA%B9%8C%EC%A7%80)
+
+---
+
 ## 📱 已發佈產品
 
 | 應用程式 | 核心特色 | 連結 |
@@ -70,7 +82,6 @@ npm install -g ryuis-brain && brain
 
 | 套件 | 最新版本 | 核心功能 | 連結 |
 | :--- | :---: | :--- | :--- |
-| **`asharyu-design-token`** | [![npm](https://img.shields.io/npm/v/asharyu-design-token?style=flat-square&color=F59E0B)](https://www.npmjs.com/package/asharyu-design-token) | 陰陽五行哲學設計令牌 & Web Components | [官方文件](https://docs.ryuislabs.com/) · [Storybook](https://6ab8fb6e60439097bb30e754-yzlzxhzexx.chromatic.com/) · [詳解](https://archive.ryuislabs.com/work/asharyu-design) |
 | **`ryuis-gamecore`** | [![npm](https://img.shields.io/npm/v/ryuis-gamecore?style=flat-square&color=10B981)](https://www.npmjs.com/package/ryuis-gamecore) | 零相依決定性 ECS、PCG32、戰鬥管線 & 回滾引擎 | [GitHub](https://github.com/yoonjonglyu/gamecore) · [文件](https://archive.ryuislabs.com/archive/package/ryuis-gamecore) |
 | **`isa-auth`** | [![npm](https://img.shields.io/npm/v/isa-auth?style=flat-square&color=8B5CF6)](https://www.npmjs.com/package/isa-auth) | 整合認證套件：OAuth2/PKCE, SIWE, World ID, Passkey & MCP | [GitHub](https://github.com/yoonjonglyu/isa-auth) · [線上展示](https://yoonjonglyu.github.io/isa-auth/) · [文件](https://archive.ryuislabs.com/archive/package/isa-auth) |
 | **`isa-util`** | [![npm](https://img.shields.io/npm/v/isa-util?style=flat-square&color=3B82F6)](https://www.npmjs.com/package/isa-util) | 零相依 TS 通用工具集（11 個子路徑、CSPRNG、271 項測試） | [GitHub](https://github.com/yoonjonglyu/util-helper) · [詳解](https://archive.ryuislabs.com/work/isa-util) |
