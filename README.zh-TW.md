@@ -18,6 +18,7 @@
   <a href="https://archive.ryuislabs.com/resume"><img src="https://img.shields.io/badge/履歷-CV-10B981?style=flat-square" alt="履歷" /></a>
   <a href="https://ryuislabs.com/"><img src="https://img.shields.io/badge/工作室-RyuisLabs-6366F1?style=flat-square" alt="RyuisLabs" /></a>
   <a href="mailto:yunjonglyu@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EF4444?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/sponsors/yoonjonglyu"><img src="https://img.shields.io/badge/Sponsor-GitHub-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white" alt="Sponsor" /></a>
   <img src="https://komarev.com/ghpvc/?username=yoonjonglyu&color=0EA5E9&style=flat-square&label=VIEWS" alt="Profile Views" />
 </p>
 
