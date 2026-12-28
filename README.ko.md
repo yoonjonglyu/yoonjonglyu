@@ -32,7 +32,7 @@
 
 ## 🧠 대표 AI 프로젝트 · Brain × Aria
 
-**[Brain (`ryuis-brain v2.0.10`)](https://github.com/yoonjonglyu/brain)** — CLI · Mission Control 웹 콕핏 · 24/7 메신저(Telegram · Slack · Discord) · OpenAI 호환 게이트웨이를 통합한 로컬 퍼스트 퍼스널 AGI 하네스입니다. 선택적으로 단일 자율 인격 **Dolls (`Aria · 청룡`)**를 장착할 수 있습니다.
+**[Brain v2.1.1](https://github.com/yoonjonglyu/brain)** — CLI · Mission Control 웹 콕핏 · 24/7 메신저(Telegram · Slack · Discord) · OpenAI 호환 게이트웨이를 통합한 로컬 퍼스트 퍼스널 AGI 하네스입니다. 선택적으로 단일 자율 인격 **Dolls (`Aria · 청룡`)**를 장착할 수 있습니다.
 
 [![npm](https://img.shields.io/npm/v/ryuis-brain?style=flat-square&color=0EA5E9&logo=npm)](https://www.npmjs.com/package/ryuis-brain)
 [![GitHub](https://img.shields.io/badge/GitHub-brain-181717?style=flat-square&logo=github)](https://github.com/yoonjonglyu/brain)
@@ -43,9 +43,9 @@
 <summary><b>빠른 시작 & 핵심 아키텍처 보기 (XML v2.3.0 · Dolls · 멀티 벤더 메시 · RSI)</b></summary>
 
 - **Zero-Coupling Dolls (`Aria`)**: `<= 280` 토큰 `<doll_identity>` 컴파일러, fail-closed Heartbeat 샌드박스(~86% 절감), 유계 진화 및 `/doll rollback`.
-- **안정적 런타임**: XML Protocol v2.3.0, `/model sync` 동적 라우팅(Google GenAI · Anthropic · OpenAI · OpenRouter · Ollama), 안전 폐루프 RSI(1~4), 64개+ 헤르메틱 테스트 스위트.
+- **안정적 런타임**: XML Protocol v2.3.0, `/model sync` 동적 라우팅(Google GenAI · Anthropic · OpenAI · OpenRouter · Ollama), 안전 폐루프 RSI(1~4), 크로스플랫폼 CI 및 회귀 테스트.
 
-- GitHub Release v2.0.10이 공개되었습니다. 하네스·플러그인 워크스페이스, Dolls의 지속 의도 및 제한된 자율 실행, 적응형 BASIC 실행, 관측 근거 기반 데스크톱 조작, MCP 연동, 다국어 지원, Live Studio와 공식 플러그인 9개를 포함합니다. CI 및 npm 발행이 완료되었으며 공개 npm 최신 버전 2.0.10을 확인했습니다. [GitHub Release v2.0.10](https://github.com/yoonjonglyu/brain/releases/tag/v2.0.10) · [npm v2.0.10](https://www.npmjs.com/package/ryuis-brain/v/2.0.10)
+- GitHub Release v2.1.1은 14개 내장 벤더의 역할별 모델 동기화, 통합 STT/TTS·채널 음성 설정, 컨텍스트 예산 및 설치 마법사 개선, 공식 플러그인 10개, 선택형 로컬 용연 아바타·업무 협업 프로토타입을 포함합니다. Windows 및 Ubuntu CI를 통과했습니다. [GitHub Release v2.1.1](https://github.com/yoonjonglyu/brain/releases/tag/v2.1.1) · [공식 웹사이트](https://archive.ryuislabs.com/brain/) · [npm 패키지](https://www.npmjs.com/package/ryuis-brain/v/2.1.1)
 
 ```bash
 npm install -g ryuis-brain && brain
@@ -105,7 +105,7 @@ npm install -g ryuis-brain && brain
 ```mermaid
 flowchart LR
     Core["코어 엔진 - Asharyu / GameCore / isa-auth / isa-util"]
-    Brain["Brain x Aria v2.0.10 - 퍼스널 AGI"]
+    Brain["Brain x Aria v2.1.1 - 퍼스널 AGI"]
     Apps["출시 앱 - SeedVault / Gravity / DaoXin / MemoFlow"]
     Hub["RyuisLabs · ISA Archive · 전주류씨 아카이브"]
 
