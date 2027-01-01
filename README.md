@@ -33,7 +33,7 @@
 
 ## 🧠 Flagship AI · Brain × Aria
 
-**[Brain v2.1.1](https://github.com/yoonjonglyu/brain)** — A local-first Personal AGI (J.A.R.V.I.S.) harness across CLI, Web Cockpit, 24/7 Messengers (Telegram · Slack · Discord), and an OpenAI-compatible Gateway, with an optional mounted autonomous identity **Dolls (`Aria · Azure Dragon`)**.
+**[Brain v2.2.1](https://github.com/yoonjonglyu/brain)** — A local-first Personal AGI (J.A.R.V.I.S.) harness across CLI, Web Cockpit, 24/7 Messengers (Telegram · Slack · Discord), and an OpenAI-compatible Gateway, with an optional mounted autonomous identity **Dolls (`Aria · Azure Dragon`)**.
 
 [![npm](https://img.shields.io/npm/v/ryuis-brain?style=flat-square&color=0EA5E9&logo=npm)](https://www.npmjs.com/package/ryuis-brain)
 [![GitHub](https://img.shields.io/badge/GitHub-brain-181717?style=flat-square&logo=github)](https://github.com/yoonjonglyu/brain)
@@ -46,7 +46,7 @@
 - **Zero-Coupling Dolls (`Aria`)**: `<= 280` tok `<doll_identity>` compiler, fail-closed Heartbeat sandbox (~86% token savings), bounded evolution & `/doll rollback`.
 - **Resilient Runtime**: XML Protocol v2.3.0, live `/model sync` routing across Google GenAI / Anthropic / OpenAI / OpenRouter / Ollama, safe closed-loop RSI (1–4), and cross-platform CI and regression tests.
 
-- GitHub Release v2.1.1 adds capability-based model sync across 14 built-in providers, unified STT/TTS and channel voice configuration, improved context budgeting and setup wizards, 10 bundled official plugins, and the optional local Yongyeon avatar and company prototypes. Windows and Ubuntu CI passed. [GitHub Release v2.1.1](https://github.com/yoonjonglyu/brain/releases/tag/v2.1.1) · [Official Website](https://archive.ryuislabs.com/brain/) · [npm package](https://www.npmjs.com/package/ryuis-brain/v/2.1.1)
+- GitHub Release v2.2.1 hardens execution and approval isolation, durable recovery, model and context reliability, tenant isolation, SaaS turn receipts and Gateway/Yongyeon stability. It builds on v2.2.0's cognitive methodology kernel, modular workspace apps and multilingual catalogs. [GitHub Release v2.2.1](https://github.com/yoonjonglyu/brain/releases/tag/v2.2.1) · [Official Website](https://archive.ryuislabs.com/brain/) · [npm package](https://www.npmjs.com/package/ryuis-brain/v/2.2.1)
 
 ```bash
 npm install -g ryuis-brain && brain
@@ -83,17 +83,17 @@ npm install -g ryuis-brain && brain
 
 | Package | Version | Role | Links |
 | :--- | :---: | :--- | :--- |
-| **`ryuis-gamecore`** | [![npm](https://img.shields.io/npm/v/ryuis-gamecore?style=flat-square&color=10B981)](https://www.npmjs.com/package/ryuis-gamecore) | Zero-dep deterministic ECS, PCG32, combat & rollback | [GitHub](https://github.com/yoonjonglyu/gamecore) · [Archive](https://archive.ryuislabs.com/archive/package/ryuis-gamecore) |
+| **`ryuis-gamecore`** | [![npm](https://img.shields.io/npm/v/ryuis-gamecore?style=flat-square&color=10B981)](https://www.npmjs.com/package/ryuis-gamecore) | v1.3.0 · Zero-dep deterministic ECS, simulation sessions, checkpoint/reconciliation & 3D render snapshots | [GitHub](https://github.com/yoonjonglyu/gamecore) · [Archive](https://archive.ryuislabs.com/archive/package/ryuis-gamecore) · [v1.3.0](https://github.com/yoonjonglyu/gamecore/releases/tag/v1.3.0) |
 | **`isa-auth`** | [![npm](https://img.shields.io/npm/v/isa-auth?style=flat-square&color=8B5CF6)](https://www.npmjs.com/package/isa-auth) | Unified auth: OAuth2/PKCE, SIWE, World ID, Passkey & MCP | [GitHub](https://github.com/yoonjonglyu/isa-auth) · [Live Demo](https://yoonjonglyu.github.io/isa-auth/) · [Archive](https://archive.ryuislabs.com/archive/package/isa-auth) |
-| **`isa-util`** | [![npm](https://img.shields.io/npm/v/isa-util?style=flat-square&color=3B82F6)](https://www.npmjs.com/package/isa-util) | Zero-dep TS utility suite (11 subpaths, CSPRNG, 271 tests) | [GitHub](https://github.com/yoonjonglyu/util-helper) · [Case Study](https://archive.ryuislabs.com/work/isa-util) |
+| **`isa-util`** | [![npm](https://img.shields.io/npm/v/isa-util?style=flat-square&color=3B82F6)](https://www.npmjs.com/package/isa-util) | v1.2.0 · Zero-dep TS utilities (11 subpaths, CSPRNG, 306 tests) | [GitHub](https://github.com/yoonjonglyu/util-helper) · [Case Study](https://archive.ryuislabs.com/work/isa-util) · [v1.2.0](https://www.npmjs.com/package/isa-util/v/1.2.0) |
 | **`custom-swipe`** | [![npm](https://img.shields.io/npm/v/custom-swipe?style=flat-square&color=EC4899)](https://www.npmjs.com/package/custom-swipe) | SSR-safe headless swipe engine (React · Vue · Svelte · WC) | [GitHub](https://github.com/yoonjonglyu/custom-swipe) · [Live Demo](https://yoonjonglyu.github.io/custom-swipe/) · [Case Study](https://archive.ryuislabs.com/work/custom-swipe) |
 
 <details>
 <summary><b>More npm packages, Web Platforms & R&D Labs</b></summary>
 
-- **More Packages**: [`react-tomato-talk`](https://github.com/yoonjonglyu/react-tomato-talk) ([Demo](https://yoonjonglyu.github.io/react-tomato-talk/) · [npm](https://www.npmjs.com/package/react-tomato-talk)) · [`react-daumpost-hook`](https://github.com/yoonjonglyu/react-daumpost-hook) ([npm](https://www.npmjs.com/package/react-daumpost-hook)) · [`isa-react-memo`](https://www.npmjs.com/package/isa-react-memo)
+- **More Packages**: [`react-tomato-talk`](https://github.com/yoonjonglyu/react-tomato-talk) ([Demo](https://yoonjonglyu.github.io/react-tomato-talk/) · [npm](https://www.npmjs.com/package/react-tomato-talk)) · [`isa-react-memo`](https://www.npmjs.com/package/isa-react-memo)
 - **Web Platforms**: [RyuisLabs](https://ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/ryuislabs)) · [ISA Archive](https://archive.ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/yoonjonglyu.github.io)) · [IsApp](https://github.com/yoonjonglyu/iapp)
-- **R&D**: **RYUis : STATUS** — A personal progress and skill-training interface; service foundations implemented, not a production launch. · **ABILITY: LogosPath** — ABILITY series scripture reading and contemplative practice app — coming soon. · **Taego** · **PersonaBook**
+- **R&D**: **RYUis : STATUS** — A personal progress and skill-training interface; service foundations implemented, not a production launch. · **[ABILITY: LogosPath](https://app.ryuislabs.com/logos-path/)** — Classical reading, divination studies and contemplative practice; web app available, Android testing. · **Taego** · **PersonaBook**
 
 </details>
 
@@ -106,7 +106,7 @@ npm install -g ryuis-brain && brain
 ```mermaid
 flowchart LR
     Core["Core Engines - Asharyu / GameCore / isa-auth / isa-util"]
-    Brain["Brain x Aria v2.1.1 - Personal AGI"]
+    Brain["Brain x Aria v2.2.1 - Personal AGI"]
     Apps["Google Play & PWA - SeedVault / Gravity / DaoXin / MemoFlow"]
     Hub["RyuisLabs · ISA Archive · jjryuarchive"]
 

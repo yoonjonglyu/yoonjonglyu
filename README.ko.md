@@ -33,7 +33,7 @@
 
 ## 🧠 대표 AI 프로젝트 · Brain × Aria
 
-**[Brain v2.1.1](https://github.com/yoonjonglyu/brain)** — CLI · Mission Control 웹 콕핏 · 24/7 메신저(Telegram · Slack · Discord) · OpenAI 호환 게이트웨이를 통합한 로컬 퍼스트 퍼스널 AGI 하네스입니다. 선택적으로 단일 자율 인격 **Dolls (`Aria · 청룡`)**를 장착할 수 있습니다.
+**[Brain v2.2.1](https://github.com/yoonjonglyu/brain)** — CLI · Mission Control 웹 콕핏 · 24/7 메신저(Telegram · Slack · Discord) · OpenAI 호환 게이트웨이를 통합한 로컬 퍼스트 퍼스널 AGI 하네스입니다. 선택적으로 단일 자율 인격 **Dolls (`Aria · 청룡`)**를 장착할 수 있습니다.
 
 [![npm](https://img.shields.io/npm/v/ryuis-brain?style=flat-square&color=0EA5E9&logo=npm)](https://www.npmjs.com/package/ryuis-brain)
 [![GitHub](https://img.shields.io/badge/GitHub-brain-181717?style=flat-square&logo=github)](https://github.com/yoonjonglyu/brain)
@@ -46,7 +46,7 @@
 - **Zero-Coupling Dolls (`Aria`)**: `<= 280` 토큰 `<doll_identity>` 컴파일러, fail-closed Heartbeat 샌드박스(~86% 절감), 유계 진화 및 `/doll rollback`.
 - **안정적 런타임**: XML Protocol v2.3.0, `/model sync` 동적 라우팅(Google GenAI · Anthropic · OpenAI · OpenRouter · Ollama), 안전 폐루프 RSI(1~4), 크로스플랫폼 CI 및 회귀 테스트.
 
-- GitHub Release v2.1.1은 14개 내장 벤더의 역할별 모델 동기화, 통합 STT/TTS·채널 음성 설정, 컨텍스트 예산 및 설치 마법사 개선, 공식 플러그인 10개, 선택형 로컬 용연 아바타·업무 협업 프로토타입을 포함합니다. Windows 및 Ubuntu CI를 통과했습니다. [GitHub Release v2.1.1](https://github.com/yoonjonglyu/brain/releases/tag/v2.1.1) · [공식 웹사이트](https://archive.ryuislabs.com/brain/) · [npm 패키지](https://www.npmjs.com/package/ryuis-brain/v/2.1.1)
+- GitHub Release v2.2.1은 실행·승인 격리, 영속 복구, 모델·컨텍스트 안정성, 테넌트 격리, SaaS 턴 영수증 및 게이트웨이·용연 안정성을 강화했습니다. v2.2.0의 인지 방법론 커널, 모듈형 워크스페이스 앱 및 다국어 카탈로그를 계승합니다. [GitHub Release v2.2.1](https://github.com/yoonjonglyu/brain/releases/tag/v2.2.1) · [공식 웹사이트](https://archive.ryuislabs.com/brain/) · [npm 패키지](https://www.npmjs.com/package/ryuis-brain/v/2.2.1)
 
 ```bash
 npm install -g ryuis-brain && brain
@@ -83,17 +83,17 @@ npm install -g ryuis-brain && brain
 
 | 패키지 | 최신 버전 | 핵심 역할 | 링크 |
 | :--- | :---: | :--- | :--- |
-| **`ryuis-gamecore`** | [![npm](https://img.shields.io/npm/v/ryuis-gamecore?style=flat-square&color=10B981)](https://www.npmjs.com/package/ryuis-gamecore) | 0-Dependency 결정론적 ECS, PCG32, 전투 & 롤백 | [GitHub](https://github.com/yoonjonglyu/gamecore) · [문서](https://archive.ryuislabs.com/archive/package/ryuis-gamecore) |
+| **`ryuis-gamecore`** | [![npm](https://img.shields.io/npm/v/ryuis-gamecore?style=flat-square&color=10B981)](https://www.npmjs.com/package/ryuis-gamecore) | v1.3.0 · 0-Dependency 결정론적 ECS, 시뮬레이션 세션, 체크포인트·재조정 및 3D 렌더 스냅샷 | [GitHub](https://github.com/yoonjonglyu/gamecore) · [문서](https://archive.ryuislabs.com/archive/package/ryuis-gamecore) · [v1.3.0](https://github.com/yoonjonglyu/gamecore/releases/tag/v1.3.0) |
 | **`isa-auth`** | [![npm](https://img.shields.io/npm/v/isa-auth?style=flat-square&color=8B5CF6)](https://www.npmjs.com/package/isa-auth) | 통합 인증 스위트: OAuth2/PKCE, SIWE, World ID, Passkey & MCP | [GitHub](https://github.com/yoonjonglyu/isa-auth) · [데모](https://yoonjonglyu.github.io/isa-auth/) · [문서](https://archive.ryuislabs.com/archive/package/isa-auth) |
-| **`isa-util`** | [![npm](https://img.shields.io/npm/v/isa-util?style=flat-square&color=3B82F6)](https://www.npmjs.com/package/isa-util) | 0-Dep TS 범용 유틸리티 (11개 서브패스, CSPRNG, 271 테스트) | [GitHub](https://github.com/yoonjonglyu/util-helper) · [아키텍처](https://archive.ryuislabs.com/work/isa-util) |
+| **`isa-util`** | [![npm](https://img.shields.io/npm/v/isa-util?style=flat-square&color=3B82F6)](https://www.npmjs.com/package/isa-util) | v1.2.0 · 0-Dep TS 유틸리티 (11개 서브패스, CSPRNG, 306 테스트) | [GitHub](https://github.com/yoonjonglyu/util-helper) · [아키텍처](https://archive.ryuislabs.com/work/isa-util) · [v1.2.0](https://www.npmjs.com/package/isa-util/v/1.2.0) |
 | **`custom-swipe`** | [![npm](https://img.shields.io/npm/v/custom-swipe?style=flat-square&color=EC4899)](https://www.npmjs.com/package/custom-swipe) | React · Vue · Svelte · Web Components용 SSR 안전 스와이프 엔진 | [GitHub](https://github.com/yoonjonglyu/custom-swipe) · [데모](https://yoonjonglyu.github.io/custom-swipe/) · [아키텍처](https://archive.ryuislabs.com/work/custom-swipe) |
 
 <details>
 <summary><b>추가 npm 패키지 · 웹 플랫폼 · 비공개 R&D 랩 펼치기</b></summary>
 
-- **추가 패키지**: [`react-tomato-talk`](https://github.com/yoonjonglyu/react-tomato-talk) ([데모](https://yoonjonglyu.github.io/react-tomato-talk/) · [npm](https://www.npmjs.com/package/react-tomato-talk)) · [`react-daumpost-hook`](https://github.com/yoonjonglyu/react-daumpost-hook) ([npm](https://www.npmjs.com/package/react-daumpost-hook)) · [`isa-react-memo`](https://www.npmjs.com/package/isa-react-memo)
+- **추가 패키지**: [`react-tomato-talk`](https://github.com/yoonjonglyu/react-tomato-talk) ([데모](https://yoonjonglyu.github.io/react-tomato-talk/) · [npm](https://www.npmjs.com/package/react-tomato-talk)) · [`isa-react-memo`](https://www.npmjs.com/package/isa-react-memo)
 - **웹 플랫폼**: [RyuisLabs](https://ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/ryuislabs)) · [ISA Archive](https://archive.ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/yoonjonglyu.github.io)) · [IsApp](https://github.com/yoonjonglyu/iapp)
-- **R&D**: **RYUis : STATUS** — 개인 성장과 숙련 훈련을 기록하는 상태창. 서비스 기반 개발 단계이며 정식 출시 전입니다. · **ABILITY: LogosPath** — 경전 읽기와 수행을 위한 ABILITY 시리즈 앱 — 커밍순. · **Taego** · **PersonaBook**
+- **R&D**: **RYUis : STATUS** — 개인 성장과 숙련 훈련을 기록하는 상태창. 서비스 기반 개발 단계이며 정식 출시 전입니다. · **[ABILITY: LogosPath](https://app.ryuislabs.com/logos-path/)** — 동서양 경전·역학·수행 앱; 웹 공개, Android 테스트 단계. · **Taego** · **PersonaBook**
 
 </details>
 
@@ -106,7 +106,7 @@ npm install -g ryuis-brain && brain
 ```mermaid
 flowchart LR
     Core["코어 엔진 - Asharyu / GameCore / isa-auth / isa-util"]
-    Brain["Brain x Aria v2.1.1 - 퍼스널 AGI"]
+    Brain["Brain x Aria v2.2.1 - 퍼스널 AGI"]
     Apps["출시 앱 - SeedVault / Gravity / DaoXin / MemoFlow"]
     Hub["RyuisLabs · ISA Archive · 전주류씨 아카이브"]
 

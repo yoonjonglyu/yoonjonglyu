@@ -33,7 +33,7 @@
 
 ## 🧠 旗艦 AI 專案 · Brain × Aria
 
-**[Brain v2.1.1](https://github.com/yoonjonglyu/brain)** — 整合終端 CLI、Mission Control 網頁控制台、24/7 即時通訊（Telegram · Slack · Discord）與 OpenAI 相容閘道器的本地優先個人 AGI 框架，可選掛載單一自主人格 **Dolls (`Aria · 青龍`)**。
+**[Brain v2.2.1](https://github.com/yoonjonglyu/brain)** — 整合終端 CLI、Mission Control 網頁控制台、24/7 即時通訊（Telegram · Slack · Discord）與 OpenAI 相容閘道器的本地優先個人 AGI 框架，可選掛載單一自主人格 **Dolls (`Aria · 青龍`)**。
 
 [![npm](https://img.shields.io/npm/v/ryuis-brain?style=flat-square&color=0EA5E9&logo=npm)](https://www.npmjs.com/package/ryuis-brain)
 [![GitHub](https://img.shields.io/badge/GitHub-brain-181717?style=flat-square&logo=github)](https://github.com/yoonjonglyu/brain)
@@ -46,7 +46,7 @@
 - **Zero-Coupling Dolls (`Aria`)**：`<= 280` tokens `<doll_identity>` 編譯器、fail-closed Heartbeat 沙盒（節省約 86% token）、有界演化與 `/doll rollback`。
 - **高可靠執行環境**：XML Protocol v2.3.0、`/model sync` 動態路由（Google GenAI · Anthropic · OpenAI · OpenRouter · Ollama）、安全閉環 RSI（1–4）與跨平台 CI 與回歸測試。
 
-- GitHub Release v2.1.1 新增 14 個內建供應商的能力分類模型同步、統一 STT/TTS 與通訊頻道語音設定、改進上下文預算及設定精靈、10 個官方外掛，以及選用的本地龍淵虛擬化身與協作原型。Windows 與 Ubuntu CI 均已通過。 [GitHub Release v2.1.1](https://github.com/yoonjonglyu/brain/releases/tag/v2.1.1) · [官方網站](https://archive.ryuislabs.com/brain/) · [npm 套件](https://www.npmjs.com/package/ryuis-brain/v/2.1.1)
+- GitHub Release v2.2.1 強化執行與核准隔離、持久化復原、模型與上下文可靠性、租戶隔離、SaaS 回合收據及 Gateway、龍淵的穩定性，並承襲 v2.2.0 的認知方法論核心、模組化工作區應用及多語言目錄。 [GitHub Release v2.2.1](https://github.com/yoonjonglyu/brain/releases/tag/v2.2.1) · [官方網站](https://archive.ryuislabs.com/brain/) · [npm 套件](https://www.npmjs.com/package/ryuis-brain/v/2.2.1)
 
 ```bash
 npm install -g ryuis-brain && brain
@@ -83,17 +83,17 @@ npm install -g ryuis-brain && brain
 
 | 套件 | 最新版本 | 核心功能 | 連結 |
 | :--- | :---: | :--- | :--- |
-| **`ryuis-gamecore`** | [![npm](https://img.shields.io/npm/v/ryuis-gamecore?style=flat-square&color=10B981)](https://www.npmjs.com/package/ryuis-gamecore) | 零相依決定性 ECS、PCG32、戰鬥管線 & 回滾引擎 | [GitHub](https://github.com/yoonjonglyu/gamecore) · [文件](https://archive.ryuislabs.com/archive/package/ryuis-gamecore) |
+| **`ryuis-gamecore`** | [![npm](https://img.shields.io/npm/v/ryuis-gamecore?style=flat-square&color=10B981)](https://www.npmjs.com/package/ryuis-gamecore) | v1.3.0 · 零相依決定性 ECS、模擬工作階段、檢查點／調和與 3D 渲染快照 | [GitHub](https://github.com/yoonjonglyu/gamecore) · [文件](https://archive.ryuislabs.com/archive/package/ryuis-gamecore) · [v1.3.0](https://github.com/yoonjonglyu/gamecore/releases/tag/v1.3.0) |
 | **`isa-auth`** | [![npm](https://img.shields.io/npm/v/isa-auth?style=flat-square&color=8B5CF6)](https://www.npmjs.com/package/isa-auth) | 整合認證套件：OAuth2/PKCE, SIWE, World ID, Passkey & MCP | [GitHub](https://github.com/yoonjonglyu/isa-auth) · [線上展示](https://yoonjonglyu.github.io/isa-auth/) · [文件](https://archive.ryuislabs.com/archive/package/isa-auth) |
-| **`isa-util`** | [![npm](https://img.shields.io/npm/v/isa-util?style=flat-square&color=3B82F6)](https://www.npmjs.com/package/isa-util) | 零相依 TS 通用工具集（11 個子路徑、CSPRNG、271 項測試） | [GitHub](https://github.com/yoonjonglyu/util-helper) · [詳解](https://archive.ryuislabs.com/work/isa-util) |
+| **`isa-util`** | [![npm](https://img.shields.io/npm/v/isa-util?style=flat-square&color=3B82F6)](https://www.npmjs.com/package/isa-util) | v1.2.0 · 零相依 TS 工具集（11 個子路徑、CSPRNG、306 項測試） | [GitHub](https://github.com/yoonjonglyu/util-helper) · [詳解](https://archive.ryuislabs.com/work/isa-util) · [v1.2.0](https://www.npmjs.com/package/isa-util/v/1.2.0) |
 | **`custom-swipe`** | [![npm](https://img.shields.io/npm/v/custom-swipe?style=flat-square&color=EC4899)](https://www.npmjs.com/package/custom-swipe) | 支援 React · Vue · Svelte · Web Components 的 SSR 安全滑動引擎 | [GitHub](https://github.com/yoonjonglyu/custom-swipe) · [線上展示](https://yoonjonglyu.github.io/custom-swipe/) · [詳解](https://archive.ryuislabs.com/work/custom-swipe) |
 
 <details>
 <summary><b>更多 npm 套件 · 網頁平台 · 私人 R&D 實驗室</b></summary>
 
-- **更多套件**：[`react-tomato-talk`](https://github.com/yoonjonglyu/react-tomato-talk) ([展示](https://yoonjonglyu.github.io/react-tomato-talk/) · [npm](https://www.npmjs.com/package/react-tomato-talk)) · [`react-daumpost-hook`](https://github.com/yoonjonglyu/react-daumpost-hook) ([npm](https://www.npmjs.com/package/react-daumpost-hook)) · [`isa-react-memo`](https://www.npmjs.com/package/isa-react-memo)
+- **更多套件**：[`react-tomato-talk`](https://github.com/yoonjonglyu/react-tomato-talk) ([展示](https://yoonjonglyu.github.io/react-tomato-talk/) · [npm](https://www.npmjs.com/package/react-tomato-talk)) · [`isa-react-memo`](https://www.npmjs.com/package/isa-react-memo)
 - **網頁平台**：[RyuisLabs](https://ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/ryuislabs)) · [ISA Archive](https://archive.ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/yoonjonglyu.github.io)) · [IsApp](https://github.com/yoonjonglyu/iapp)
-- **R&D**: **RYUis : STATUS** — 記錄個人進展與技能訓練的狀態介面。已建立服務基礎，尚未正式發布。 · **ABILITY: LogosPath** — ABILITY 系列經典閱讀與修習應用程式 — 即將推出。 · **Taego** · **PersonaBook**
+- **R&D**: **RYUis : STATUS** — 記錄個人進展與技能訓練的狀態介面。已建立服務基礎，尚未正式發布。 · **[ABILITY: LogosPath](https://app.ryuislabs.com/logos-path/)** — 經典閱讀、命理與修習應用程式；Web 已公開，Android 測試中。 · **Taego** · **PersonaBook**
 
 </details>
 
@@ -106,7 +106,7 @@ npm install -g ryuis-brain && brain
 ```mermaid
 flowchart LR
     Core["核心引擎 - Asharyu / GameCore / isa-auth / isa-util"]
-    Brain["Brain x Aria v2.1.1 - 個人 AGI"]
+    Brain["Brain x Aria v2.2.1 - 個人 AGI"]
     Apps["已發佈應用 - SeedVault / Gravity / DaoXin / MemoFlow"]
     Hub["RyuisLabs · ISA Archive · 全州柳氏典藏"]
 
