@@ -72,9 +72,9 @@ npm install -g ryuis-brain && brain
 
 | 應用程式 | 核心特色 | 連結 |
 | :--- | :--- | :--- |
-| **🔐 SeedVault** `v1.1.0 RC` | 具復原中心、私密記錄、6語言及生物辨識／自動鎖定改善的離線加密金庫（v1.1.0 發布候選版） | [Google Play](https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault) · [架構詳解](https://archive.ryuislabs.com/work/seedvault) |
+| **🔐 SeedVault** `v1.1.0` | 具復原中心、私密記錄、6語言及生物辨識／自動鎖定改善的離線加密金庫 | [Google Play](https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault) · [架構詳解](https://archive.ryuislabs.com/work/seedvault) |
 | **🌌 ABILITY: Gravity** `v1.1+` | 基於 Pure-Dart Melos (`core`·`time`·`timestop`·`ui`) 的 4 種專注計時模式 & 4 階核心進化 | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.timer) · [架構詳解](https://archive.ryuislabs.com/work/ability-gravity) |
-| **☯️ ABILITY: DaoXin** `v2.2.1 (Web)` | 具修行年表、話頭、共振呼吸及4語言的本地優先修習習慣規劃工具（v2.2.1 Web） | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.daoxin) · [網頁 PWA](https://yoonjonglyu.github.io/daoxin/) · [GitHub](https://github.com/yoonjonglyu/daoxin) · [詳解](https://archive.ryuislabs.com/work/daoxin) |
+| **☯️ ABILITY: DaoXin** `v2.2.1` | 具修行年表、話頭、共振呼吸及4語言的本地優先修習習慣規劃工具 | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.daoxin) · [網頁 PWA](https://yoonjonglyu.github.io/daoxin/) · [GitHub](https://github.com/yoonjonglyu/daoxin) · [詳解](https://archive.ryuislabs.com/work/daoxin) |
 | **🧱 MemoFlow** `v2.0.8` | 支援 `IndexedDB` 與無伺服器 Google Drive LWW 同步的俄羅斯方塊筆記規劃器 (`PWA` · `Android` · `Electron`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.memo) · [網頁 PWA](https://yoonjonglyu.github.io/memo/) · [GitHub](https://github.com/yoonjonglyu/memo) · [詳解](https://archive.ryuislabs.com/work/memo) |
 
 ---

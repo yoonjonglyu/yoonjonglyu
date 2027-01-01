@@ -72,9 +72,9 @@ npm install -g ryuis-brain && brain
 
 | App | What It Does | Links |
 | :--- | :--- | :--- |
-| **🔐 SeedVault** `v1.1.0 RC` | Offline encrypted vault with Recovery Center, private records, six languages and improved biometric/session lock; v1.1.0 release candidate | [Google Play](https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault) · [Case Study](https://archive.ryuislabs.com/work/seedvault) |
+| **🔐 SeedVault** `v1.1.0` | Offline encrypted vault with Recovery Center, private records, six languages and improved biometric/session lock | [Google Play](https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault) · [Case Study](https://archive.ryuislabs.com/work/seedvault) |
 | **🌌 ABILITY: Gravity** `v1.1+` | Focus timer & 4-tier core evolution built on Pure-Dart Melos (`core` · `time` · `timestop` · `ui`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.timer) · [Case Study](https://archive.ryuislabs.com/work/ability-gravity) |
-| **☯️ ABILITY: DaoXin** `v2.2.1 (web)` | Cultivation habit planner with practice chronicle, Hwadu, resonance breathing and four languages; v2.2.1 web | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.daoxin) · [Live PWA](https://yoonjonglyu.github.io/daoxin/) · [GitHub](https://github.com/yoonjonglyu/daoxin) · [Case Study](https://archive.ryuislabs.com/work/daoxin) |
+| **☯️ ABILITY: DaoXin** `v2.2.1` | Cultivation habit planner with practice chronicle, Hwadu, resonance breathing and four languages | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.daoxin) · [Live PWA](https://yoonjonglyu.github.io/daoxin/) · [GitHub](https://github.com/yoonjonglyu/daoxin) · [Case Study](https://archive.ryuislabs.com/work/daoxin) |
 | **🧱 MemoFlow** `v2.0.8` | Tetris-block offline planner with `IndexedDB` & serverless Google Drive LWW sync (`PWA` · `Android` · `Electron`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.memo) · [Live PWA](https://yoonjonglyu.github.io/memo/) · [GitHub](https://github.com/yoonjonglyu/memo) · [Case Study](https://archive.ryuislabs.com/work/memo) |
 
 ---
