@@ -72,9 +72,9 @@ npm install -g ryuis-brain && brain
 
 | 앱 | 핵심 소개 | 링크 |
 | :--- | :--- | :--- |
-| **🔐 SeedVault** `v1.0.4` | 온디바이스 제로 지식 · PQC 대응 암호화 금고 (`Argon2id`, TEE 생체 인증, `FLAG_SECURE`, QR 백업) | [Google Play](https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault) · [아키텍처](https://archive.ryuislabs.com/work/seedvault) |
+| **🔐 SeedVault** `v1.1.0 RC` | 복구 센터·비공개 기록·6개 언어·생체 인증 및 자동 잠금 개선을 담은 오프라인 암호화 금고(v1.1.0 출시 후보) | [Google Play](https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault) · [아키텍처](https://archive.ryuislabs.com/work/seedvault) |
 | **🌌 ABILITY: Gravity** `v1.1+` | 순수 Dart Melos(`core`·`time`·`timestop`·`ui`) 기반 4종 집중 타이머 & 4단계 코어 진화 | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.timer) · [아키텍처](https://archive.ryuislabs.com/work/ability-gravity) |
-| **☯️ ABILITY: DaoXin** `v2.2.0` | 24종 매일의 화두와 공명 호흡 조식을 결합한 선협 수양 습관 트래커 (`React 19` · `Capacitor 8`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.daoxin) · [웹 PWA](https://yoonjonglyu.github.io/daoxin/) · [GitHub](https://github.com/yoonjonglyu/daoxin) · [아키텍처](https://archive.ryuislabs.com/work/daoxin) |
+| **☯️ ABILITY: DaoXin** `v2.2.1 (웹)` | 수행 연대기·화두·공명 호흡·4개 언어를 지원하는 로컬 퍼스트 수련 습관 플래너(v2.2.1 웹) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.daoxin) · [웹 PWA](https://yoonjonglyu.github.io/daoxin/) · [GitHub](https://github.com/yoonjonglyu/daoxin) · [아키텍처](https://archive.ryuislabs.com/work/daoxin) |
 | **🧱 MemoFlow** `v2.0.8` | `IndexedDB` & 서버 없는 Google Drive LWW 동기화 지원 테트리스 블록 플래너 (`PWA` · `Android` · `Electron`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.memo) · [웹 PWA](https://yoonjonglyu.github.io/memo/) · [GitHub](https://github.com/yoonjonglyu/memo) · [아키텍처](https://archive.ryuislabs.com/work/memo) |
 
 ---

@@ -72,9 +72,9 @@ npm install -g ryuis-brain && brain
 
 | アプリ | 概要 | リンク |
 | :--- | :--- | :--- |
-| **🔐 SeedVault** `v1.0.4` | オンデバイス・ゼロ知識 & PQC対応暗号金庫 (`Argon2id`, TEE生体認証, `FLAG_SECURE`, QRバックアップ) | [Google Play](https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault) · [詳細](https://archive.ryuislabs.com/work/seedvault) |
+| **🔐 SeedVault** `v1.1.0 RC` | 復旧センター・非公開記録・6言語・生体認証／自動ロックを改善した完全オフライン暗号化金庫（v1.1.0 リリース候補） | [Google Play](https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault) · [詳細](https://archive.ryuislabs.com/work/seedvault) |
 | **🌌 ABILITY: Gravity** `v1.1+` | Pure-Dart Melos (`core`·`time`·`timestop`·`ui`) ベースの4種集中タイマー & 4段階コア進化 | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.timer) · [詳細](https://archive.ryuislabs.com/work/ability-gravity) |
-| **☯️ ABILITY: DaoXin** `v2.2.0` | 毎日24種の公案と共鳴呼吸リチュアルを融合した仙侠修養習慣トラッカー (`React 19` · `Capacitor 8`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.daoxin) · [Web PWA](https://yoonjonglyu.github.io/daoxin/) · [GitHub](https://github.com/yoonjonglyu/daoxin) · [詳細](https://archive.ryuislabs.com/work/daoxin) |
+| **☯️ ABILITY: DaoXin** `v2.2.1 (Web)` | 修行年表・話頭・共鳴呼吸・4言語に対応した修行習慣プランナー（v2.2.1 Web） | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.daoxin) · [Web PWA](https://yoonjonglyu.github.io/daoxin/) · [GitHub](https://github.com/yoonjonglyu/daoxin) · [詳細](https://archive.ryuislabs.com/work/daoxin) |
 | **🧱 MemoFlow** `v2.0.8` | `IndexedDB` & サーバーレス Google Drive LWW 同期対応テトリスブロック型プランナー (`PWA` · `Android` · `Electron`) | [Google Play](https://play.google.com/store/apps/details?id=com.yoonjongryu.memo) · [Web PWA](https://yoonjonglyu.github.io/memo/) · [GitHub](https://github.com/yoonjonglyu/memo) · [詳細](https://archive.ryuislabs.com/work/memo) |
 
 ---
