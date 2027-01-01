@@ -93,7 +93,7 @@ npm install -g ryuis-brain && brain
 
 - **추가 패키지**: [`react-tomato-talk`](https://github.com/yoonjonglyu/react-tomato-talk) ([데모](https://yoonjonglyu.github.io/react-tomato-talk/) · [npm](https://www.npmjs.com/package/react-tomato-talk)) · [`isa-react-memo`](https://www.npmjs.com/package/isa-react-memo)
 - **웹 플랫폼**: [RyuisLabs](https://ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/ryuislabs)) · [ISA Archive](https://archive.ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/yoonjonglyu.github.io)) · [IsApp](https://github.com/yoonjonglyu/iapp)
-- **R&D**: **RYUis : STATUS** — 개인 성장과 숙련 훈련을 기록하는 상태창. 서비스 기반 개발 단계이며 정식 출시 전입니다. · **[ABILITY: LogosPath](https://app.ryuislabs.com/logos-path/)** — 동서양 경전·역학·수행 앱; 웹 공개, Android 테스트 단계. · **Taego** · **PersonaBook**
+- **R&D**: **RYUis : STATUS** — 개인 성장과 숙련 훈련을 기록하는 상태창. 서비스 기반 개발 단계이며 정식 출시 전입니다. · **ABILITY: LogosPath** — 동서양 경전·역학·수행 앱; Android 테스트 단계이며 정식 출시 전입니다. · **Taego** · **PersonaBook**
 
 </details>
 

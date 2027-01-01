@@ -93,7 +93,7 @@ npm install -g ryuis-brain && brain
 
 - **More Packages**: [`react-tomato-talk`](https://github.com/yoonjonglyu/react-tomato-talk) ([Demo](https://yoonjonglyu.github.io/react-tomato-talk/) · [npm](https://www.npmjs.com/package/react-tomato-talk)) · [`isa-react-memo`](https://www.npmjs.com/package/isa-react-memo)
 - **Web Platforms**: [RyuisLabs](https://ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/ryuislabs)) · [ISA Archive](https://archive.ryuislabs.com/) ([GitHub](https://github.com/yoonjonglyu/yoonjonglyu.github.io)) · [IsApp](https://github.com/yoonjonglyu/iapp)
-- **R&D**: **RYUis : STATUS** — A personal progress and skill-training interface; service foundations implemented, not a production launch. · **[ABILITY: LogosPath](https://app.ryuislabs.com/logos-path/)** — Classical reading, divination studies and contemplative practice; web app available, Android testing. · **Taego** · **PersonaBook**
+- **R&D**: **RYUis : STATUS** — A personal progress and skill-training interface; service foundations implemented, not a production launch. · **ABILITY: LogosPath** — Classical reading, divination studies and contemplative practice; Android in testing, not yet generally available. · **Taego** · **PersonaBook**
 
 </details>
 
